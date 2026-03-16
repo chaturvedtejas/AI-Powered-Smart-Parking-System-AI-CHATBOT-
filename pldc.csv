@@ -1,0 +1,501 @@
+﻿NumberPlate,InTime,OutTime,DurationMinutes,Paid,AmountPaid,PaymentMethod,VehicleType,SlotNumber,VacancyNextVehicle,IsOvertime,EntryGate,ExitGate,MembershipStatus,CameraDetectedPlate,Notes,OwnerName,ContactNumber,VehicleBrand,VehicleModel,VehicleColor
+TN17LO5986,2025-04-16 16:19:00,2025-04-16 20:43:00,264,Yes,132,None,TwoWheeler,K16,TRUE,TRUE,Gate1,Gate2,VIP,FALSE,Fast exit,Robert Williams,(628)372-6553x27835,Mahindra,Thar,Silver
+KA23LU1837,2025-03-20 11:00:00,2025-03-20 16:13:00,313,No,0,None,Car,L26,TRUE,TRUE,Gate2,Gate1,Regular,FALSE,,Jerome Donovan,001-762-948-2924,Hyundai,i20,Green
+TN51OG9687,2025-01-24 17:08:00,2025-01-24 17:50:00,42,No,0,None,Car,Y30,FALSE,FALSE,Gate1,Gate3,Visitor,FALSE,Extended stay,John Rodriguez,335-828-5198x27118,Toyota,Camry,Red
+DL91LS5659,2025-03-10 11:05:00,2025-03-10 12:56:00,111,Yes,55.5,Cash,Truck,N21,TRUE,FALSE,Gate1,Gate2,Regular,TRUE,Extended stay,Gerald Scott,+1-497-381-6244x343,Hyundai,i20,Red
+MH59DG8298,2025-04-26 17:36:00,2025-04-26 23:50:00,374,No,0,None,Truck,K23,TRUE,TRUE,Gate3,Gate2,VIP,FALSE,Parked incorrectly,Debbie Anderson,389-980-9556,Ford,Figo,Blue
+MH54YE8840,2025-03-19 13:58:00,2025-03-19 15:40:00,102,No,0,None,Truck,F12,TRUE,FALSE,Gate2,Gate2,VIP,FALSE,,John Jones,(467)332-7362,Tata,Altroz,Blue
+MH80VX1114,2025-02-21 09:11:00,2025-02-21 11:44:00,153,Yes,76.5,Cash,TwoWheeler,Q20,FALSE,FALSE,Gate3,Gate1,Regular,TRUE,,Ryan Cook,392.443.1620,Hyundai,Venue,Blue
+KA43ML8351,2025-02-28 18:18:00,2025-03-01 00:19:00,361,No,0,None,TwoWheeler,Q11,FALSE,TRUE,Gate1,Gate1,Visitor,TRUE,Parked incorrectly,Denise Phillips,001-638-785-3117x76270,Hyundai,i20,Black
+KA69WG3789,2025-04-24 19:47:00,2025-04-25 02:52:00,425,Yes,212.5,None,Car,X24,TRUE,TRUE,Gate2,Gate1,Visitor,TRUE,,Brittany Watson,230.883.6056x765,Toyota,Fortuner,Blue
+KA41NE6221,2025-03-23 06:57:00,2025-03-23 14:17:00,440,Yes,220,Cash,Truck,L24,TRUE,TRUE,Gate1,Gate2,VIP,FALSE,Parked incorrectly,Sergio Mills,840-318-7805x71139,Mahindra,XUV300,Grey
+MH22GP1738,2025-03-21 13:53:00,2025-03-21 19:36:00,343,Yes,171.5,CreditCard,TwoWheeler,W18,TRUE,TRUE,Gate3,Gate1,Visitor,TRUE,Parked incorrectly,Jaime Byrd,9240013255,Mahindra,Scorpio,Red
+TN81AL3306,2025-01-21 17:35:00,2025-01-22 00:39:00,424,No,0,None,Truck,M4,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Extended stay,Jacob Cardenas,0176936507,Hyundai,Venue,Black
+MH32FL1578,2025-01-03 06:03:00,2025-01-03 10:47:00,284,No,0,None,Truck,U1,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Fast exit,Alex Stewart,858.301.7397x65052,Maruti Suzuki,Swift,Black
+MH33RV2830,2025-02-19 08:51:00,2025-02-19 11:11:00,140,No,0,None,Car,S22,TRUE,FALSE,Gate1,Gate2,Regular,FALSE,,Becky Brown,259-633-5777x271,Mahindra,XUV300,Red
+DL39NV9131,2025-03-11 17:36:00,2025-03-11 22:56:00,320,No,0,None,Truck,G5,TRUE,TRUE,Gate3,Gate2,VIP,TRUE,,Amy Mccann,250-174-3293x69272,Maruti Suzuki,Swift,Green
+TN56UM3148,2025-04-09 18:25:00,2025-04-09 19:01:00,36,Yes,18,None,Car,W12,TRUE,FALSE,Gate1,Gate3,Regular,FALSE,Extended stay,Eric Smith,0594592879,Honda,CR-V,Silver
+KA50PN2583,2025-04-10 13:57:00,2025-04-10 17:41:00,224,Yes,112,CreditCard,Truck,Y7,TRUE,FALSE,Gate1,Gate3,VIP,TRUE,Fast exit,Shannon Stanley,(233)396-7396x2444,Ford,Endeavour,Green
+KA80XT5594,2025-01-21 15:45:00,2025-01-21 21:24:00,339,No,0,None,TwoWheeler,S16,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,Fast exit,Robert Andrews,(544)384-9639,Hyundai,i20,Blue
+MH93PA2321,2025-03-14 14:16:00,2025-03-14 16:47:00,151,No,0,None,Truck,C19,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Parked incorrectly,Ashley Cummings,+1-003-242-5120x72084,Ford,EcoSport,Black
+KA64AI8817,2025-03-03 13:33:00,2025-03-03 17:20:00,227,No,0,None,TwoWheeler,P7,FALSE,FALSE,Gate3,Gate3,Regular,FALSE,Parked incorrectly,Paul Baker,+1-602-764-1380x31456,Mahindra,Scorpio,White
+MH56CE4326,2025-03-12 15:09:00,2025-03-12 19:30:00,261,No,0,None,Car,Y15,TRUE,TRUE,Gate3,Gate2,VIP,FALSE,Parked incorrectly,Lee Lucas,(704)038-6565x578,Toyota,Fortuner,Red
+TN34ZA8762,2025-03-21 09:36:00,2025-03-21 16:10:00,394,Yes,197,CreditCard,TwoWheeler,P8,TRUE,TRUE,Gate2,Gate1,Regular,FALSE,Extended stay,Kenneth Porter,001-133-139-5433x7528,Honda,Accord,Grey
+KA84WN6643,2025-04-19 09:55:00,2025-04-19 16:45:00,410,No,0,None,Truck,U12,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Fast exit,Robert Jones,312.027.3628,Ford,Figo,Blue
+KA24HX1615,2025-02-14 15:58:00,2025-02-14 19:03:00,185,No,0,None,Car,X10,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Parked incorrectly,Daniel Higgins,+1-486-113-5821,Tata,Altroz,Red
+TN98UF8956,2025-02-12 09:38:00,2025-02-12 10:46:00,68,No,0,None,TwoWheeler,N19,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,Fast exit,Alison Williams,408-000-8739,Ford,Figo,White
+KA69QR5814,2025-01-14 12:16:00,2025-01-14 17:24:00,308,No,0,None,Truck,P23,TRUE,TRUE,Gate3,Gate2,VIP,FALSE,Extended stay,Mrs. Debra Delgado,580.446.5969,Toyota,Camry,White
+MH31BJ1129,2025-04-03 08:35:00,2025-04-03 10:55:00,140,Yes,70,Cash,Truck,E6,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Matthew Carter,+1-056-519-5842x568,Hyundai,Venue,Green
+MH18QF4034,2025-04-09 10:22:00,2025-04-09 13:51:00,209,Yes,104.5,UPI,TwoWheeler,L6,TRUE,FALSE,Gate3,Gate2,VIP,FALSE,Parked incorrectly,Diana Carson,250.341.4133x821,Hyundai,Creta,Blue
+KA60CD3666,2025-02-15 14:20:00,2025-02-15 17:32:00,192,Yes,96,UPI,Car,R30,TRUE,FALSE,Gate2,Gate1,Visitor,FALSE,Fast exit,Cassandra Thompson,+1-172-025-0831x605,Hyundai,i20,White
+TN51SG1373,2025-04-25 15:15:00,2025-04-25 21:28:00,373,No,0,None,Truck,K11,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Fast exit,Katherine Graham,142-656-0818x6289,Honda,City,Grey
+MH51VW6454,2025-02-08 14:45:00,2025-02-08 19:55:00,310,No,0,None,TwoWheeler,U28,TRUE,TRUE,Gate3,Gate1,Regular,TRUE,,Christina Foster,(229)046-6211,Toyota,Camry,Green
+MH43CI6765,2025-03-16 14:51:00,2025-03-16 18:51:00,240,Yes,120,UPI,Truck,M9,TRUE,FALSE,Gate2,Gate3,Visitor,TRUE,Parked incorrectly,Cheryl Acosta,001-491-382-3600,Honda,Civic,Silver
+DL50FF7239,2025-02-06 17:54:00,2025-02-06 21:41:00,227,Yes,113.5,Cash,Truck,L16,TRUE,FALSE,Gate1,Gate1,Regular,FALSE,Fast exit,Deanna Reed,(114)460-7289,Mahindra,XUV700,Grey
+DL35UF7714,2025-02-14 08:03:00,2025-02-14 11:34:00,211,No,0,None,Truck,P21,TRUE,FALSE,Gate2,Gate1,Regular,TRUE,,Scott Lambert,865-508-6327x24569,Hyundai,i20,White
+KA90MZ9545,2025-04-05 13:12:00,2025-04-05 16:52:00,220,No,0,None,Truck,E10,TRUE,FALSE,Gate1,Gate2,VIP,TRUE,Extended stay,Steven Gibson,(806)488-3953x487,Hyundai,Venue,Black
+KA11EP9011,2025-02-03 20:34:00,2025-02-03 21:16:00,42,No,0,None,Car,Y22,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,Extended stay,Lee Buchanan Jr.,(737)409-4874x03950,Toyota,Fortuner,Silver
+KA99HL9660,2025-03-22 19:16:00,2025-03-22 22:00:00,164,Yes,82,Cash,Car,W21,TRUE,FALSE,Gate1,Gate2,Regular,TRUE,Extended stay,Joan Sanders,001-907-619-5768x2149,Ford,Figo,Silver
+KA38JO3105,2025-02-22 10:59:00,2025-02-22 15:37:00,278,Yes,139,UPI,Car,W27,TRUE,TRUE,Gate1,Gate2,Regular,TRUE,,Lisa Miller,620-296-0631x2429,Tata,Harrier,Blue
+KA58UW2892,2025-03-02 13:08:00,2025-03-02 20:48:00,460,Yes,230,Cash,TwoWheeler,Q14,TRUE,TRUE,Gate2,Gate2,Visitor,FALSE,Parked incorrectly,Edward Ferrell DVM,(567)344-0038,Toyota,Corolla,Black
+DL22YO7119,2025-03-21 14:49:00,2025-03-21 15:26:00,37,No,0,None,TwoWheeler,M15,TRUE,FALSE,Gate2,Gate1,VIP,FALSE,Fast exit,Robin Wallace,384-366-4132x68116,Mahindra,Scorpio,Red
+DL16NH8259,2025-02-08 19:25:00,2025-02-08 21:18:00,113,Yes,56.5,Cash,TwoWheeler,T8,TRUE,FALSE,Gate2,Gate3,Visitor,TRUE,,Christopher Nguyen,8505805748,Toyota,Innova,Silver
+KA85NF7004,2025-03-27 18:17:00,2025-03-27 20:30:00,133,Yes,66.5,None,Car,C5,TRUE,FALSE,Gate2,Gate2,Visitor,TRUE,Parked incorrectly,James Barton,001-919-142-6862x87340,Mahindra,XUV700,Red
+DL70BN9714,2025-01-24 06:02:00,2025-01-24 07:56:00,114,Yes,57,None,Truck,B11,TRUE,FALSE,Gate2,Gate3,Regular,TRUE,Parked incorrectly,Nathan Brown,+1-856-265-8330x697,Honda,City,Red
+MH81GH2901,2025-02-22 11:39:00,2025-02-22 18:57:00,438,No,0,None,Truck,D24,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Fast exit,Lisa Galloway,001-947-043-3395x8722,Toyota,Fortuner,Grey
+DL39BF4124,2025-02-17 10:43:00,2025-02-17 18:04:00,441,No,0,None,TwoWheeler,C28,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Fast exit,Sean Watson,001-754-166-0085x9333,Tata,Harrier,White
+DL70WW4926,2025-02-22 16:02:00,2025-02-22 21:04:00,302,No,0,None,Car,T3,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Parked incorrectly,Nicholas Walters,(373)941-6658x840,Hyundai,i20,Blue
+KA12BG2828,2025-01-18 11:01:00,2025-01-18 16:51:00,350,Yes,175,None,Truck,V13,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Steven Smith,001-931-324-6272x670,Hyundai,Creta,Green
+KA47BJ1439,2025-02-16 14:14:00,2025-02-16 15:55:00,101,Yes,50.5,Cash,Truck,X22,TRUE,FALSE,Gate2,Gate1,VIP,FALSE,Fast exit,Zachary Wright,001-660-131-3484x6571,Honda,CR-V,Blue
+TN79JX9380,2025-01-04 18:15:00,2025-01-04 21:49:00,214,No,0,None,TwoWheeler,O7,TRUE,FALSE,Gate1,Gate3,Regular,FALSE,Fast exit,Natalie Brooks,+1-282-260-3105x64064,Mahindra,Scorpio,Blue
+DL46QB7013,2025-02-06 06:00:00,2025-02-06 06:49:00,49,No,0,None,Truck,O11,TRUE,FALSE,Gate1,Gate1,Regular,TRUE,,Amanda Graham,001-287-725-6570,Toyota,Innova,Silver
+MH39UW7774,2025-03-12 12:54:00,2025-03-12 15:00:00,126,No,0,None,Truck,P27,FALSE,FALSE,Gate3,Gate2,VIP,TRUE,Fast exit,Elizabeth Robertson,+1-713-658-8505x00321,Toyota,Fortuner,Blue
+KA18HR1728,2025-01-14 11:22:00,2025-01-14 14:14:00,172,Yes,86,None,Car,J21,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,Fast exit,Nicole Ross,001-235-419-2950x763,Tata,Altroz,Green
+TN81LV8954,2025-01-17 16:57:00,2025-01-17 17:49:00,52,Yes,26,CreditCard,Car,B21,TRUE,FALSE,Gate1,Gate2,Regular,FALSE,Extended stay,Danielle Davis,397.774.8926x119,Maruti Suzuki,Dzire,Silver
+TN95EJ7628,2025-01-14 17:22:00,2025-01-14 19:16:00,114,Yes,57,CreditCard,Truck,M8,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,Extended stay,Mary Harris,+1-093-793-6911,Ford,EcoSport,Black
+DL52FB1298,2025-01-22 08:05:00,2025-01-22 08:29:00,24,No,0,None,Truck,M23,TRUE,FALSE,Gate2,Gate2,Regular,FALSE,Extended stay,Jeff Garrison,598-653-6252x687,Ford,EcoSport,Blue
+KA25WB9235,2025-04-13 16:21:00,2025-04-13 22:08:00,347,Yes,173.5,CreditCard,Truck,O8,TRUE,TRUE,Gate1,Gate1,Visitor,TRUE,Extended stay,Matthew Miles,8895546078,Mahindra,XUV300,White
+DL68NO4894,2025-02-18 14:14:00,2025-02-18 21:47:00,453,No,0,None,TwoWheeler,E20,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,,Christopher Cole,126.827.0047x59053,Toyota,Fortuner,Black
+DL60JU6200,2025-01-13 17:24:00,2025-01-13 19:03:00,99,No,0,None,Truck,Q6,TRUE,FALSE,Gate2,Gate1,Visitor,TRUE,Fast exit,Michelle Sanchez,667.354.7344x36411,Toyota,Camry,White
+KA48XW1021,2025-04-07 13:57:00,2025-04-07 16:44:00,167,No,0,None,TwoWheeler,P13,TRUE,FALSE,Gate1,Gate2,VIP,FALSE,Fast exit,Ryan Brock,+1-737-745-6371,Ford,EcoSport,Grey
+TN59FQ2337,2025-03-11 11:34:00,2025-03-11 12:30:00,56,No,0,None,Car,K28,TRUE,FALSE,Gate2,Gate2,Visitor,TRUE,Parked incorrectly,Cristina Jones,+1-404-651-5170x34615,Honda,Accord,Blue
+TN84WC7353,2025-02-05 16:23:00,2025-02-05 23:11:00,408,No,0,None,TwoWheeler,E29,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Parked incorrectly,Evan Parker,935-449-8494,Maruti Suzuki,Baleno,White
+TN45GA2267,2025-03-28 13:52:00,2025-03-28 18:17:00,265,No,0,None,Car,M24,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,,Alejandro Montoya,952-638-1081,Mahindra,Scorpio,White
+TN62YJ3222,2025-04-14 10:07:00,2025-04-14 17:50:00,463,Yes,231.5,None,Truck,O7,TRUE,TRUE,Gate1,Gate2,Regular,TRUE,Fast exit,Sarah Miller,(550)909-1111,Ford,Aspire,Grey
+TN71HN4734,2025-02-22 17:29:00,2025-02-23 00:23:00,414,Yes,207,UPI,TwoWheeler,J10,TRUE,TRUE,Gate2,Gate3,Visitor,TRUE,Extended stay,Reginald Nash,(968)985-4637x1335,Ford,Aspire,Red
+DL22XQ1762,2025-03-14 15:28:00,2025-03-14 19:48:00,260,Yes,130,UPI,Car,Z25,TRUE,TRUE,Gate1,Gate1,Regular,TRUE,,Alicia Shea,(376)914-9881,Maruti Suzuki,Swift,Grey
+DL35KW9784,2025-02-26 15:11:00,2025-02-26 22:19:00,428,Yes,214,CreditCard,Truck,C4,TRUE,TRUE,Gate1,Gate1,Regular,TRUE,Parked incorrectly,Christopher Mckenzie,246.940.0248,Ford,EcoSport,Black
+TN20HJ4472,2025-01-18 08:38:00,2025-01-18 14:24:00,346,Yes,173,None,TwoWheeler,A26,TRUE,TRUE,Gate2,Gate3,VIP,FALSE,Fast exit,Devin Gregory,023.581.7124x7136,Maruti Suzuki,Baleno,Blue
+KA58GK7218,2025-01-16 16:12:00,2025-01-16 22:37:00,385,No,0,None,TwoWheeler,E19,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Parked incorrectly,Jason Jimenez,446.609.4530,Ford,EcoSport,Black
+TN90AT2541,2025-01-14 19:33:00,2025-01-15 01:54:00,381,No,0,None,Truck,O20,TRUE,TRUE,Gate3,Gate2,Regular,FALSE,Parked incorrectly,Morgan Sullivan,(695)394-7361,Maruti Suzuki,Swift,Grey
+TN78SD7692,2025-03-20 16:56:00,2025-03-20 21:14:00,258,No,0,None,Car,E3,FALSE,TRUE,Gate2,Gate1,Regular,TRUE,Extended stay,Cathy Hughes,001-209-126-9120x679,Ford,Aspire,Silver
+MH21SZ9554,2025-03-25 19:49:00,2025-03-25 22:17:00,148,No,0,None,TwoWheeler,N21,TRUE,FALSE,Gate3,Gate1,Visitor,TRUE,Extended stay,Jamie Mccoy,(619)874-8507,Ford,Endeavour,White
+DL35FF1935,2025-03-09 09:27:00,2025-03-09 16:45:00,438,Yes,219,None,Truck,Y1,TRUE,TRUE,Gate3,Gate2,Regular,FALSE,Extended stay,James Pena,059.690.5433x02452,Ford,Figo,Blue
+KA66ZN3306,2025-03-26 16:37:00,2025-03-26 19:21:00,164,Yes,82,Cash,TwoWheeler,U18,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,Parked incorrectly,Robert Figueroa,168-710-8759,Mahindra,Thar,Silver
+DL36SC8924,2025-04-14 16:57:00,2025-04-14 19:24:00,147,No,0,None,TwoWheeler,D10,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Extended stay,Gary Fletcher,(207)142-3845x84445,Ford,EcoSport,Blue
+KA66LT3734,2025-02-16 19:15:00,2025-02-16 21:54:00,159,No,0,None,Truck,Z7,TRUE,FALSE,Gate2,Gate2,Visitor,FALSE,Extended stay,Amber Hill,352.052.1397,Honda,City,Grey
+TN63MO8349,2025-01-13 08:47:00,2025-01-13 15:07:00,380,Yes,190,Cash,Truck,S3,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Fast exit,Mr. Glenn Chambers,(024)385-9793x7017,Ford,Endeavour,Black
+MH39OU1950,2025-04-17 08:38:00,2025-04-17 13:19:00,281,No,0,None,TwoWheeler,X2,TRUE,TRUE,Gate3,Gate2,Visitor,FALSE,Fast exit,Alexander Dunn,755.737.1908x5982,Honda,CR-V,Green
+TN33QC4399,2025-01-25 18:08:00,2025-01-25 20:12:00,124,Yes,62,UPI,Car,Y11,TRUE,FALSE,Gate2,Gate2,Regular,TRUE,Extended stay,Cathy Abbott,308-060-4481x3689,Toyota,Fortuner,Green
+KA78ZZ2366,2025-04-01 09:49:00,2025-04-01 11:11:00,82,Yes,41,Cash,Truck,P19,TRUE,FALSE,Gate1,Gate1,VIP,FALSE,Parked incorrectly,Lori Campbell,848-167-2146,Maruti Suzuki,Celerio,Black
+MH97HU7018,2025-02-07 15:04:00,2025-02-07 20:34:00,330,No,0,None,Car,O5,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,,Richard Franco,+1-171-209-6725x8486,Honda,City,Silver
+TN84BO2305,2025-02-21 08:31:00,2025-02-21 12:36:00,245,Yes,122.5,UPI,TwoWheeler,U21,TRUE,TRUE,Gate2,Gate3,VIP,TRUE,,Vanessa Johnson,258-700-3774,Honda,City,Blue
+TN20PS1338,2025-03-22 12:00:00,2025-03-22 16:46:00,286,No,0,None,TwoWheeler,B5,TRUE,TRUE,Gate2,Gate1,VIP,TRUE,Fast exit,Michael Madden,(582)954-7318,Mahindra,Thar,Blue
+TN20EN6648,2025-01-23 17:18:00,2025-01-24 00:34:00,436,No,0,None,Car,Y20,TRUE,TRUE,Gate3,Gate2,Regular,TRUE,Extended stay,Clifford Williams,935-983-6742x1896,Ford,Figo,Blue
+DL53SV1482,2025-02-03 14:44:00,2025-02-03 19:54:00,310,Yes,155,CreditCard,Car,R1,TRUE,TRUE,Gate1,Gate2,Visitor,TRUE,Extended stay,Jeffrey Henry,007-675-8331x301,Tata,Altroz,Silver
+TN82JY1002,2025-04-08 06:46:00,2025-04-08 10:08:00,202,No,0,None,Car,C23,TRUE,FALSE,Gate2,Gate1,VIP,TRUE,Parked incorrectly,Melissa Salas,001-292-361-8806x913,Honda,Civic,Silver
+DL65BU6199,2025-02-25 20:20:00,2025-02-26 01:12:00,292,Yes,146,UPI,Car,C11,TRUE,TRUE,Gate1,Gate1,Visitor,TRUE,Extended stay,Christine Price DDS,392-529-6745x43986,Honda,Civic,White
+MH61TQ5114,2025-01-17 12:46:00,2025-01-17 15:09:00,143,Yes,71.5,CreditCard,Car,J29,TRUE,FALSE,Gate2,Gate2,Regular,FALSE,Parked incorrectly,Brandon Garcia,209.454.6881x0648,Ford,Aspire,Blue
+TN32BD7899,2025-03-18 16:02:00,2025-03-18 19:04:00,182,Yes,91,Cash,Truck,K18,TRUE,FALSE,Gate2,Gate2,Visitor,FALSE,Parked incorrectly,Alyssa Ray,222.525.2895x02609,Maruti Suzuki,Baleno,Silver
+TN91FP6712,2025-03-03 08:15:00,2025-03-03 13:21:00,306,No,0,None,Truck,Z4,TRUE,TRUE,Gate3,Gate3,Regular,TRUE,,Jessica Fowler,8320481597,Maruti Suzuki,Swift,White
+DL54CD2355,2025-03-16 10:27:00,2025-03-16 16:25:00,358,No,0,None,Truck,T1,TRUE,TRUE,Gate3,Gate3,VIP,FALSE,Fast exit,Jessica Nguyen,027-846-4923,Ford,Endeavour,Black
+KA34BF6431,2025-02-05 15:31:00,2025-02-05 19:40:00,249,No,0,None,Truck,U2,TRUE,TRUE,Gate3,Gate1,Regular,TRUE,Extended stay,Susan Carter,(376)935-7778x21853,Tata,Altroz,Black
+DL30ZY3608,2025-02-19 17:43:00,2025-02-19 19:09:00,86,No,0,None,TwoWheeler,V21,TRUE,FALSE,Gate3,Gate2,Regular,FALSE,Extended stay,Trevor Sherman,7025254917,Tata,Harrier,Green
+TN76BU5221,2025-04-13 16:58:00,2025-04-13 23:03:00,365,Yes,182.5,None,Truck,I12,TRUE,TRUE,Gate3,Gate1,VIP,TRUE,Extended stay,Evan Rice,001-955-142-1286x088,Honda,Accord,Black
+DL20VK9420,2025-03-12 15:41:00,2025-03-12 21:58:00,377,Yes,188.5,Cash,Truck,P29,TRUE,TRUE,Gate3,Gate3,VIP,TRUE,Fast exit,William Farrell,+1-135-776-5795x9141,Honda,CR-V,White
+DL95PY5457,2025-04-16 07:02:00,2025-04-16 09:58:00,176,No,0,None,Truck,W29,TRUE,FALSE,Gate2,Gate1,Regular,TRUE,,Benjamin Bailey,3163327941,Hyundai,i20,Black
+MH61PK1619,2025-04-14 20:38:00,2025-04-15 02:20:00,342,Yes,171,UPI,TwoWheeler,S5,TRUE,TRUE,Gate3,Gate2,Visitor,TRUE,Parked incorrectly,Bonnie Nguyen,640-502-3283x876,Mahindra,Thar,Green
+TN97DI3342,2025-03-06 12:48:00,2025-03-06 20:12:00,444,Yes,222,None,Car,A22,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Fast exit,Lisa Garner,001-130-892-1995,Honda,Civic,Red
+TN10NL2384,2025-01-24 07:37:00,2025-01-24 15:35:00,478,No,0,None,TwoWheeler,D29,TRUE,TRUE,Gate1,Gate3,Visitor,TRUE,,Jeffery Austin,103-638-6792,Mahindra,Scorpio,White
+MH75RB7281,2025-04-03 19:41:00,2025-04-03 21:24:00,103,Yes,51.5,CreditCard,Car,V1,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Extended stay,Kelly Fields,001-080-846-0427,Toyota,Innova,Green
+MH82EJ6754,2025-04-03 11:21:00,2025-04-03 17:01:00,340,Yes,170,None,Car,X11,TRUE,TRUE,Gate3,Gate3,Regular,FALSE,Extended stay,Mark Martinez,4520857497,Maruti Suzuki,Swift,White
+MH55VJ9455,2025-02-09 07:43:00,2025-02-09 11:12:00,209,No,0,None,Truck,H12,FALSE,FALSE,Gate2,Gate2,Visitor,FALSE,Parked incorrectly,Curtis Spears,(104)531-8848x73711,Maruti Suzuki,Celerio,Green
+TN51CI1632,2025-04-05 07:43:00,2025-04-05 11:36:00,233,Yes,116.5,None,Car,Y13,TRUE,FALSE,Gate1,Gate1,VIP,FALSE,Parked incorrectly,Patricia Moore,(837)639-4007x4636,Maruti Suzuki,Celerio,Blue
+DL43NN6314,2025-04-20 08:51:00,2025-04-20 14:04:00,313,No,0,None,Truck,V25,TRUE,TRUE,Gate3,Gate1,Visitor,FALSE,Parked incorrectly,James Woods,001-459-834-5463x63029,Hyundai,Creta,Red
+KA25CG7084,2025-04-27 12:32:00,2025-04-27 17:47:00,315,No,0,None,Truck,J18,TRUE,TRUE,Gate1,Gate3,Regular,FALSE,,Dakota Johnson DVM,796.523.0248x55049,Mahindra,XUV300,Red
+KA38DH3479,2025-03-12 09:11:00,2025-03-12 10:46:00,95,Yes,47.5,CreditCard,Car,E18,TRUE,FALSE,Gate2,Gate1,Visitor,FALSE,Parked incorrectly,Donna Torres,116-011-2360x9503,Ford,Figo,Red
+MH90EF8516,2025-01-04 18:28:00,2025-01-05 00:47:00,379,No,0,None,Truck,R18,TRUE,TRUE,Gate2,Gate1,VIP,FALSE,Extended stay,Elizabeth Cole,(416)193-6298,Ford,Endeavour,Blue
+KA36QL1644,2025-03-13 12:28:00,2025-03-13 17:32:00,304,No,0,None,Truck,I26,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Jeffrey Rodriguez,(188)211-3665,Hyundai,Verna,Black
+MH15MG3471,2025-01-24 12:44:00,2025-01-24 16:44:00,240,Yes,120,Cash,TwoWheeler,N3,TRUE,FALSE,Gate2,Gate3,Visitor,TRUE,Extended stay,Spencer Franklin,2743001375,Toyota,Innova,Blue
+KA51TO8577,2025-03-14 18:19:00,2025-03-14 19:07:00,48,No,0,None,TwoWheeler,O4,TRUE,FALSE,Gate1,Gate1,Visitor,TRUE,Parked incorrectly,Anthony Williams,001-435-414-5758,Honda,Accord,Green
+KA41EH6425,2025-04-28 12:03:00,2025-04-28 15:54:00,231,Yes,115.5,CreditCard,TwoWheeler,U6,TRUE,FALSE,Gate2,Gate1,Visitor,TRUE,Parked incorrectly,Karen Johnson,122.987.8446x29852,Honda,CR-V,Black
+KA68GT8461,2025-02-01 06:15:00,2025-02-01 13:51:00,456,Yes,228,None,TwoWheeler,X21,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Fast exit,Molly Gibson,797-333-3179x92829,Mahindra,XUV700,Blue
+KA65NW4171,2025-02-21 16:47:00,2025-02-21 23:44:00,417,Yes,208.5,CreditCard,Car,B5,TRUE,TRUE,Gate2,Gate1,Visitor,TRUE,Fast exit,Donna Reynolds,+1-768-259-8498,Mahindra,XUV700,Grey
+MH58JW3477,2025-04-04 08:49:00,2025-04-04 13:51:00,302,No,0,None,TwoWheeler,T16,TRUE,TRUE,Gate2,Gate1,VIP,TRUE,Parked incorrectly,Richard Camacho,+1-226-500-0478,Mahindra,XUV300,Blue
+MH38HX4977,2025-04-12 11:59:00,2025-04-12 12:56:00,57,Yes,28.5,None,Truck,H17,TRUE,FALSE,Gate1,Gate2,Regular,TRUE,Extended stay,Michelle Jones,(253)765-0916,Tata,Nexon,Green
+KA16DA5723,2025-04-23 06:52:00,2025-04-23 08:33:00,101,Yes,50.5,Cash,Car,U17,TRUE,FALSE,Gate3,Gate3,Regular,FALSE,,Jennifer Gray,2382111028,Toyota,Corolla,Black
+MH30RX1057,2025-03-01 18:26:00,2025-03-01 22:13:00,227,No,0,None,Truck,A18,TRUE,FALSE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Diana Savage,760-634-7379x15540,Tata,Harrier,Blue
+TN73SI1878,2025-04-14 06:45:00,2025-04-14 07:02:00,17,No,0,None,Car,K26,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,,Shelley Jones,(399)763-9263,Tata,Safari,Black
+TN30ML7975,2025-03-06 15:58:00,2025-03-06 19:08:00,190,No,0,None,Truck,X4,TRUE,FALSE,Gate3,Gate1,Regular,FALSE,Parked incorrectly,Christopher Jackson,(955)377-0661,Mahindra,Thar,Silver
+KA14GP7004,2025-01-01 14:54:00,2025-01-01 19:43:00,289,Yes,144.5,Cash,TwoWheeler,R27,FALSE,TRUE,Gate3,Gate3,Regular,TRUE,Fast exit,Mark Andrews,(872)749-0192x3026,Mahindra,Scorpio,Blue
+DL77IS5887,2025-04-21 20:02:00,2025-04-22 00:45:00,283,Yes,141.5,None,Truck,X24,TRUE,TRUE,Gate3,Gate1,Visitor,FALSE,Parked incorrectly,Michelle Myers,186.530.3898,Maruti Suzuki,Celerio,Blue
+TN73DW9737,2025-03-17 08:17:00,2025-03-17 14:41:00,384,No,0,None,TwoWheeler,A3,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Fast exit,Tracy Navarro,(441)559-0130x37718,Honda,Accord,Red
+KA35ZJ7015,2025-02-16 16:33:00,2025-02-16 23:15:00,402,No,0,None,TwoWheeler,N16,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Parked incorrectly,Roger Gibbs,965-715-8477x949,Mahindra,Scorpio,Green
+MH57AZ8083,2025-01-19 12:08:00,2025-01-19 12:48:00,40,Yes,20,UPI,TwoWheeler,A7,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,,Suzanne Moore,4702072787,Maruti Suzuki,Swift,Silver
+TN77FY2085,2025-01-04 07:13:00,2025-01-04 11:10:00,237,Yes,118.5,None,Car,N9,TRUE,FALSE,Gate1,Gate2,Visitor,FALSE,Fast exit,Kristina Holden,(309)441-6936,Honda,Civic,Blue
+TN26QH7804,2025-04-16 17:32:00,2025-04-16 20:22:00,170,No,0,None,Truck,Z14,TRUE,FALSE,Gate3,Gate3,VIP,TRUE,Extended stay,Andrea Curtis,+1-782-055-4911,Mahindra,XUV700,Red
+KA51SA2130,2025-02-23 12:22:00,2025-02-23 20:04:00,462,No,0,None,Car,E22,TRUE,TRUE,Gate2,Gate1,Visitor,FALSE,Fast exit,Mr. Zachary Durham,+1-144-290-4337x5037,Toyota,Innova,Blue
+KA95FM7222,2025-04-19 16:11:00,2025-04-19 18:45:00,154,Yes,77,UPI,Car,V23,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Extended stay,Christian Aguirre,001-896-267-2526x851,Hyundai,Verna,Black
+MH88UR1555,2025-02-14 09:13:00,2025-02-14 10:01:00,48,No,0,None,TwoWheeler,X4,TRUE,FALSE,Gate3,Gate1,Visitor,FALSE,Parked incorrectly,Courtney Torres,001-077-577-8551x64299,Toyota,Corolla,White
+DL75CQ2238,2025-03-27 12:54:00,2025-03-27 19:46:00,412,Yes,206,None,TwoWheeler,G7,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Sheila Jones,+1-554-217-8303x4843,Toyota,Fortuner,Grey
+MH64WC2783,2025-04-02 09:28:00,2025-04-02 13:54:00,266,No,0,None,TwoWheeler,X24,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,,Christopher Hood,+1-734-217-1776x6773,Toyota,Corolla,Red
+TN41QJ2478,2025-01-17 12:53:00,2025-01-17 17:23:00,270,Yes,135,Cash,Car,D18,TRUE,TRUE,Gate1,Gate2,Regular,TRUE,Parked incorrectly,Shane Jones,+1-363-449-0007x78238,Mahindra,Thar,Grey
+KA33AA1999,2025-03-17 11:50:00,2025-03-17 15:17:00,207,No,0,None,Truck,A3,TRUE,FALSE,Gate3,Gate1,Visitor,TRUE,Fast exit,Nathaniel Cox,+1-143-359-3605x0372,Tata,Nexon,Silver
+KA23OJ2538,2025-04-12 06:27:00,2025-04-12 13:45:00,438,Yes,219,None,Truck,B9,TRUE,TRUE,Gate2,Gate1,Visitor,FALSE,Extended stay,Eric Marquez,138-624-9117x11940,Ford,Aspire,Blue
+KA79YA4219,2025-02-23 14:09:00,2025-02-23 14:37:00,28,Yes,14,CreditCard,Truck,F24,TRUE,FALSE,Gate1,Gate3,VIP,FALSE,Parked incorrectly,Angela Johnson,(402)289-1527x66878,Mahindra,Scorpio,White
+KA15JR4641,2025-04-08 13:13:00,2025-04-08 15:44:00,151,No,0,None,TwoWheeler,U2,TRUE,FALSE,Gate1,Gate1,Regular,TRUE,Extended stay,Larry Bowers,361.598.8456x3406,Toyota,Corolla,Blue
+TN65NT7744,2025-01-17 07:43:00,2025-01-17 12:53:00,310,Yes,155,UPI,Car,J23,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Extended stay,John Villarreal,828-083-4492x6958,Mahindra,Thar,Silver
+MH59DS1793,2025-04-07 19:25:00,2025-04-08 01:11:00,346,Yes,173,CreditCard,TwoWheeler,F26,TRUE,TRUE,Gate3,Gate1,Regular,FALSE,,Michael Foster,(423)120-5565,Honda,CR-V,White
+TN63BK4898,2025-04-24 10:06:00,2025-04-24 10:49:00,43,Yes,21.5,UPI,Car,R2,TRUE,FALSE,Gate3,Gate3,Regular,TRUE,,Mark Mosley,001-354-801-3093x13864,Hyundai,Venue,Silver
+MH35YZ3630,2025-04-11 09:33:00,2025-04-11 11:27:00,114,No,0,None,Car,Y28,TRUE,FALSE,Gate1,Gate2,VIP,FALSE,,Olivia Peters,(763)496-4749,Ford,Aspire,Grey
+KA85MS9458,2025-02-14 10:35:00,2025-02-14 18:07:00,452,No,0,None,TwoWheeler,S7,FALSE,TRUE,Gate3,Gate2,VIP,TRUE,Fast exit,Gwendolyn Mckenzie,001-139-163-6565x4499,Hyundai,Creta,Silver
+DL26SB1074,2025-03-20 12:46:00,2025-03-20 14:08:00,82,No,0,None,TwoWheeler,D28,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Fast exit,Brittney Brown,001-012-580-4040,Toyota,Innova,Silver
+TN54DA8148,2025-03-21 17:19:00,2025-03-21 20:22:00,183,No,0,None,TwoWheeler,T21,FALSE,FALSE,Gate3,Gate2,Visitor,TRUE,,Nicole Hernandez,+1-837-594-7327x927,Mahindra,XUV700,Blue
+TN79HO8970,2025-02-22 18:41:00,2025-02-22 20:52:00,131,No,0,None,Truck,O17,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Extended stay,Kathryn Flores,(372)998-9538,Ford,Aspire,Green
+KA89ZD2212,2025-04-14 11:01:00,2025-04-14 17:08:00,367,Yes,183.5,Cash,Car,T19,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,,Angela Moore,+1-686-123-0241x83283,Mahindra,XUV300,Green
+MH22SX4633,2025-03-10 18:42:00,2025-03-10 19:42:00,60,No,0,None,Car,E26,TRUE,FALSE,Gate2,Gate3,Regular,TRUE,Parked incorrectly,Kenneth Newton,7140772912,Ford,Aspire,Grey
+DL54KG9150,2025-02-27 12:01:00,2025-02-27 17:23:00,322,No,0,None,Truck,W17,TRUE,TRUE,Gate3,Gate3,VIP,TRUE,Extended stay,Anthony Rocha,+1-802-202-8330,Tata,Altroz,Blue
+TN79YW7990,2025-02-05 15:12:00,2025-02-05 21:49:00,397,Yes,198.5,CreditCard,Truck,B20,TRUE,TRUE,Gate1,Gate1,VIP,TRUE,,Hannah Bowers,290.270.6212,Hyundai,Verna,Black
+TN76ZB7055,2025-01-16 09:42:00,2025-01-16 12:43:00,181,No,0,None,Truck,E17,FALSE,FALSE,Gate1,Gate1,VIP,TRUE,,Laurie Farrell,001-711-081-1534x360,Honda,Accord,Blue
+KA52ZY1105,2025-04-22 14:20:00,2025-04-22 16:46:00,146,Yes,73,CreditCard,TwoWheeler,Z20,TRUE,FALSE,Gate3,Gate1,Regular,TRUE,,Nicholas Lang,(943)608-6533,Hyundai,Verna,Green
+DL28UM8964,2025-01-03 09:31:00,2025-01-03 13:45:00,254,Yes,127,None,Truck,R3,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,,Kim Fernandez,018.153.9112x1525,Ford,Figo,White
+DL57OA7459,2025-04-24 08:40:00,2025-04-24 13:06:00,266,No,0,None,Truck,I14,TRUE,TRUE,Gate2,Gate1,VIP,FALSE,,Tyler Long,+1-605-767-4719x5756,Ford,EcoSport,Grey
+TN21SH9839,2025-03-09 13:01:00,2025-03-09 14:09:00,68,Yes,34,CreditCard,Car,U15,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Parked incorrectly,Jennifer Alvarado,001-508-866-9348x7073,Hyundai,Verna,Red
+DL23VQ2250,2025-03-08 16:34:00,2025-03-08 17:10:00,36,Yes,18,UPI,Truck,B24,FALSE,FALSE,Gate3,Gate3,VIP,TRUE,Fast exit,Adriana Beard,+1-223-680-4500x45098,Mahindra,XUV300,Red
+TN44JX7780,2025-01-24 19:09:00,2025-01-25 00:44:00,335,Yes,167.5,None,Truck,P1,TRUE,TRUE,Gate3,Gate1,Visitor,FALSE,Fast exit,Carl Calhoun,001-432-932-1612x5932,Honda,Accord,White
+TN67IK9652,2025-04-24 17:12:00,2025-04-24 18:05:00,53,No,0,None,Car,U24,TRUE,FALSE,Gate3,Gate2,Visitor,TRUE,Extended stay,Franklin Higgins,826.550.2553x9310,Mahindra,XUV300,Green
+MH38BA3224,2025-02-06 06:59:00,2025-02-06 11:43:00,284,No,0,None,TwoWheeler,K8,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,Fast exit,George Tucker,001-370-111-6261x9214,Mahindra,XUV700,Silver
+MH18VV1268,2025-04-11 08:08:00,2025-04-11 09:03:00,55,Yes,27.5,CreditCard,Truck,I18,TRUE,FALSE,Gate2,Gate2,Visitor,FALSE,Fast exit,Anthony Black,498.007.1593x20080,Toyota,Camry,Green
+MH92NF3351,2025-04-10 20:45:00,2025-04-11 03:01:00,376,Yes,188,CreditCard,Truck,K12,TRUE,TRUE,Gate1,Gate2,Visitor,FALSE,Fast exit,Tami Lewis,(919)413-6855x60605,Tata,Harrier,Black
+TN27PO9676,2025-04-25 10:42:00,2025-04-25 15:41:00,299,No,0,None,TwoWheeler,L11,TRUE,TRUE,Gate3,Gate1,VIP,TRUE,Parked incorrectly,Nicole Collins,901.954.4531x293,Tata,Altroz,Silver
+KA49NN9737,2025-04-03 07:37:00,2025-04-03 15:20:00,463,No,0,None,Car,H7,TRUE,TRUE,Gate3,Gate1,Visitor,TRUE,Parked incorrectly,Michael Mason,8382124725,Mahindra,XUV300,Grey
+MH43JE5754,2025-04-04 11:22:00,2025-04-04 15:45:00,263,No,0,None,TwoWheeler,A16,TRUE,TRUE,Gate1,Gate1,Visitor,TRUE,Fast exit,Scott Ashley,863.079.8780x311,Hyundai,Verna,Blue
+MH71OG4866,2025-03-07 15:40:00,2025-03-07 22:03:00,383,Yes,191.5,CreditCard,Car,P24,TRUE,TRUE,Gate3,Gate2,Regular,FALSE,Extended stay,Kimberly Tucker,+1-010-178-1952x54046,Ford,EcoSport,Silver
+TN54PN3141,2025-02-13 08:59:00,2025-02-13 09:29:00,30,No,0,None,TwoWheeler,R15,TRUE,FALSE,Gate2,Gate3,VIP,TRUE,,Angela Sanchez,013-068-9317,Toyota,Fortuner,Grey
+MH81GB2243,2025-03-10 17:35:00,2025-03-10 20:30:00,175,No,0,None,Truck,Z24,TRUE,FALSE,Gate3,Gate2,Regular,FALSE,Parked incorrectly,Michael Howell,(097)579-7871x365,Tata,Altroz,Black
+TN26NL8274,2025-02-24 16:11:00,2025-02-24 16:28:00,17,Yes,8.5,Cash,Truck,W13,TRUE,FALSE,Gate1,Gate2,VIP,FALSE,Parked incorrectly,John Fields,+1-149-883-0288x9442,Tata,Altroz,Black
+KA22RQ2998,2025-01-12 17:17:00,2025-01-12 21:24:00,247,Yes,123.5,UPI,TwoWheeler,S2,TRUE,TRUE,Gate3,Gate1,VIP,TRUE,,Daniel Hayes,+1-567-972-8697x62539,Toyota,Corolla,Grey
+MH21KG8175,2025-04-11 09:33:00,2025-04-11 16:34:00,421,Yes,210.5,CreditCard,Truck,O14,TRUE,TRUE,Gate1,Gate2,Regular,FALSE,Fast exit,Jessica Cook,2335136385,Honda,CR-V,White
+DL90FM6075,2025-01-11 18:20:00,2025-01-11 23:54:00,334,No,0,None,Car,F7,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Parked incorrectly,Joseph Davis,(334)655-6599x180,Toyota,Corolla,Green
+MH24MK8541,2025-01-10 12:04:00,2025-01-10 16:12:00,248,Yes,124,None,Truck,V8,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,,Thomas Daniel,+1-471-832-2193x4030,Ford,EcoSport,Grey
+KA58NY2078,2025-04-18 13:49:00,2025-04-18 19:10:00,321,Yes,160.5,UPI,Car,Q19,TRUE,TRUE,Gate1,Gate3,Visitor,TRUE,,Yvonne Potts,(600)409-3113,Maruti Suzuki,Dzire,Grey
+DL66EL1905,2025-04-09 18:17:00,2025-04-09 19:05:00,48,No,0,None,Truck,P5,TRUE,FALSE,Gate3,Gate1,Visitor,TRUE,,Kyle Salazar,+1-535-757-9118x392,Toyota,Camry,Silver
+MH33HD5564,2025-01-16 06:24:00,2025-01-16 11:22:00,298,Yes,149,None,Truck,D25,TRUE,TRUE,Gate3,Gate2,Visitor,FALSE,Fast exit,Hannah Glass,249-067-1804,Maruti Suzuki,Swift,Black
+TN12QE7257,2025-03-16 16:49:00,2025-03-16 20:15:00,206,No,0,None,Truck,Y20,TRUE,FALSE,Gate1,Gate3,Visitor,TRUE,Parked incorrectly,Adam Hull,+1-681-121-8380x0719,Hyundai,i20,White
+MH97QL2392,2025-04-06 12:59:00,2025-04-06 17:40:00,281,No,0,None,Truck,T1,TRUE,TRUE,Gate2,Gate3,Visitor,FALSE,Parked incorrectly,Andrea Saunders,+1-131-238-6036x291,Mahindra,XUV700,White
+TN84VZ4297,2025-04-19 11:09:00,2025-04-19 17:49:00,400,Yes,200,UPI,Car,O4,TRUE,TRUE,Gate3,Gate2,Visitor,FALSE,,Monica Smith,671.547.9541,Honda,CR-V,Black
+MH20KH4013,2025-02-09 13:36:00,2025-02-09 19:17:00,341,No,0,None,TwoWheeler,U18,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,,William Wilson,(177)481-8970x161,Maruti Suzuki,Baleno,Silver
+KA82IN6004,2025-03-25 13:18:00,2025-03-25 14:39:00,81,Yes,40.5,None,Car,T8,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,Fast exit,Daisy Riley,(810)172-2268,Tata,Altroz,Blue
+KA18PG2606,2025-04-26 06:22:00,2025-04-26 13:26:00,424,Yes,212,UPI,Truck,B30,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Extended stay,Tina Waters,+1-337-283-1423x8014,Honda,City,Blue
+MH98UQ5336,2025-02-04 19:01:00,2025-02-05 01:11:00,370,No,0,None,Car,Y9,TRUE,TRUE,Gate1,Gate1,VIP,TRUE,Extended stay,Harold Shaw,(505)980-6691,Hyundai,i20,Red
+MH93KF6584,2025-02-02 20:09:00,2025-02-02 22:06:00,117,No,0,None,Truck,T27,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Fast exit,Angela Hall,+1-721-857-5190x963,Honda,Civic,Blue
+MH72AP1618,2025-02-02 17:20:00,2025-02-02 23:24:00,364,Yes,182,Cash,Car,T23,TRUE,TRUE,Gate1,Gate2,VIP,FALSE,Fast exit,Jennifer Parker,(484)925-8295x638,Honda,CR-V,Blue
+KA92NA7661,2025-01-13 09:08:00,2025-01-13 09:28:00,20,Yes,10,Cash,TwoWheeler,E18,TRUE,FALSE,Gate3,Gate3,VIP,FALSE,,Jerry Hines,376.002.8201x4355,Ford,EcoSport,Red
+TN95ES4276,2025-02-15 13:55:00,2025-02-15 17:10:00,195,No,0,None,Car,Y9,TRUE,FALSE,Gate3,Gate3,VIP,TRUE,Extended stay,David Estes,739-546-2204x92044,Ford,Endeavour,Silver
+TN68LJ4517,2025-01-25 20:20:00,2025-01-25 21:14:00,54,Yes,27,None,TwoWheeler,P28,TRUE,FALSE,Gate2,Gate3,Regular,TRUE,Extended stay,Gloria Hudson,683-914-7222x8761,Tata,Safari,Black
+TN21GG4536,2025-04-02 11:15:00,2025-04-02 12:05:00,50,Yes,25,CreditCard,Truck,J8,TRUE,FALSE,Gate2,Gate2,Visitor,TRUE,Fast exit,Victor Cain,001-848-811-6987x526,Mahindra,XUV700,Grey
+KA99RT8341,2025-01-01 20:04:00,2025-01-02 03:04:00,420,No,0,None,Truck,J24,TRUE,TRUE,Gate3,Gate1,Visitor,FALSE,,Shari Rodriguez,861.752.2211,Maruti Suzuki,Dzire,Red
+TN36AW9782,2025-01-10 16:15:00,2025-01-10 17:57:00,102,No,0,None,Truck,U18,TRUE,FALSE,Gate1,Gate3,VIP,FALSE,Parked incorrectly,Jacob Barnes,(275)206-2458x64510,Tata,Harrier,Silver
+DL32RL4656,2025-01-15 09:20:00,2025-01-15 11:01:00,101,No,0,None,TwoWheeler,B14,TRUE,FALSE,Gate1,Gate1,VIP,FALSE,Fast exit,Jason Phillips,001-779-806-7059x070,Mahindra,XUV700,White
+TN84BO3063,2025-03-01 19:18:00,2025-03-01 23:01:00,223,No,0,None,Car,E13,TRUE,FALSE,Gate2,Gate3,VIP,FALSE,,John Green,+1-809-891-6732x1614,Hyundai,Verna,Blue
+KA22DU6157,2025-04-27 13:38:00,2025-04-27 20:24:00,406,No,0,None,TwoWheeler,S25,TRUE,TRUE,Gate1,Gate3,Regular,TRUE,Extended stay,Brandon Williamson,001-290-924-6057x154,Toyota,Corolla,Green
+MH48RJ2020,2025-02-15 19:18:00,2025-02-15 19:39:00,21,Yes,10.5,CreditCard,Truck,G15,TRUE,FALSE,Gate3,Gate2,VIP,FALSE,Parked incorrectly,Scott Holland,8245290893,Ford,Figo,Black
+DL75RL6740,2025-02-04 09:43:00,2025-02-04 12:57:00,194,No,0,None,Car,T22,TRUE,FALSE,Gate3,Gate2,Visitor,TRUE,Fast exit,Tammy Morgan,(316)534-6321x1689,Toyota,Fortuner,Grey
+DL89HH7573,2025-04-03 14:25:00,2025-04-03 15:57:00,92,Yes,46,UPI,Truck,U24,TRUE,FALSE,Gate2,Gate1,VIP,TRUE,Parked incorrectly,Michael Harrison,001-809-573-8574,Ford,Figo,Blue
+KA26FC6747,2025-03-08 13:20:00,2025-03-08 18:32:00,312,Yes,156,UPI,Truck,R14,TRUE,TRUE,Gate3,Gate3,Regular,TRUE,Extended stay,Lisa Carter,940-304-5298x5425,Mahindra,Scorpio,Green
+DL73BI4061,2025-04-08 17:06:00,2025-04-08 18:58:00,112,Yes,56,Cash,TwoWheeler,J29,TRUE,FALSE,Gate1,Gate2,VIP,FALSE,Parked incorrectly,Patrick Ball,(619)423-4945x83872,Mahindra,Scorpio,Black
+MH57VQ4488,2025-02-02 11:34:00,2025-02-02 13:32:00,118,Yes,59,None,TwoWheeler,R5,TRUE,FALSE,Gate2,Gate2,Visitor,FALSE,,Nicholas Watson,712-340-0802x586,Hyundai,i20,White
+MH58LA1427,2025-02-11 14:02:00,2025-02-11 18:19:00,257,Yes,128.5,Cash,TwoWheeler,G18,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,Extended stay,Randall Gutierrez,038.007.3050x6478,Ford,EcoSport,White
+MH80AA3108,2025-03-16 15:20:00,2025-03-16 16:06:00,46,Yes,23,UPI,Truck,I1,TRUE,FALSE,Gate2,Gate1,VIP,TRUE,,Louis Smith,+1-151-597-2167x68535,Toyota,Corolla,Red
+DL61HH5893,2025-02-25 17:06:00,2025-02-25 22:35:00,329,Yes,164.5,UPI,Car,J26,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,Fast exit,Dr. Lance Figueroa MD,766-466-5826x5856,Maruti Suzuki,Swift,Silver
+TN40EW7141,2025-03-10 16:29:00,2025-03-10 20:15:00,226,Yes,113,None,TwoWheeler,B28,TRUE,FALSE,Gate2,Gate3,Visitor,TRUE,Parked incorrectly,Michael Williams,+1-274-224-3195x00408,Honda,Civic,White
+KA42HV4064,2025-03-18 07:03:00,2025-03-18 14:14:00,431,Yes,215.5,CreditCard,Car,H21,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,Extended stay,Joseph Cox,+1-010-666-7364x6482,Honda,Accord,Green
+DL24RT5034,2025-01-18 08:35:00,2025-01-18 16:04:00,449,Yes,224.5,UPI,TwoWheeler,S27,FALSE,TRUE,Gate3,Gate2,VIP,FALSE,Fast exit,Kayla Gates,(705)344-0737x93429,Tata,Nexon,White
+TN65DL2466,2025-04-12 10:58:00,2025-04-12 13:12:00,134,Yes,67,Cash,Car,V16,TRUE,FALSE,Gate1,Gate3,VIP,FALSE,Fast exit,Shaun Bullock,282-438-9713,Tata,Nexon,White
+KA85BE9534,2025-04-21 11:39:00,2025-04-21 12:15:00,36,Yes,18,UPI,Truck,Q19,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,Parked incorrectly,Victoria Davidson,0752272582,Hyundai,Venue,Green
+TN57SD2393,2025-03-10 11:50:00,2025-03-10 18:03:00,373,No,0,None,Truck,E12,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Extended stay,Jenna Savage,001-243-303-7328x1522,Ford,Endeavour,Blue
+MH82JN5124,2025-03-18 09:00:00,2025-03-18 15:24:00,384,No,0,None,TwoWheeler,T6,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Fast exit,Wayne Woodard,988-063-5835x60557,Toyota,Camry,Blue
+TN82QA8773,2025-02-18 20:59:00,2025-02-18 22:02:00,63,Yes,31.5,CreditCard,Truck,I13,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Extended stay,Shannon Washington,(412)081-9631x54294,Tata,Harrier,Green
+MH16AR6502,2025-02-09 18:34:00,2025-02-09 19:41:00,67,Yes,33.5,None,TwoWheeler,O9,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Fast exit,Lauren Mcgee,(924)942-6542,Hyundai,Venue,Blue
+TN73KC7445,2025-03-06 11:39:00,2025-03-06 16:08:00,269,No,0,None,Car,U12,TRUE,TRUE,Gate3,Gate3,VIP,FALSE,,Mr. Donald Dean,+1-566-487-1867x7900,Mahindra,Scorpio,Silver
+TN56FH6137,2025-02-10 17:10:00,2025-02-10 21:10:00,240,Yes,120,UPI,Car,Z3,FALSE,FALSE,Gate2,Gate3,VIP,FALSE,Parked incorrectly,Roberto Gray,+1-689-432-2559x594,Maruti Suzuki,Baleno,Red
+KA43LM8275,2025-03-12 09:48:00,2025-03-12 17:05:00,437,Yes,218.5,Cash,Car,D4,FALSE,TRUE,Gate3,Gate1,VIP,TRUE,Fast exit,Miss Stephanie Harvey,(396)573-5961x4029,Tata,Nexon,White
+DL37DU8185,2025-02-06 14:06:00,2025-02-06 19:35:00,329,Yes,164.5,None,TwoWheeler,F20,TRUE,TRUE,Gate1,Gate2,Visitor,FALSE,,Pamela Andrews,868-302-8934x05797,Maruti Suzuki,Baleno,Red
+KA86UN1475,2025-04-21 07:03:00,2025-04-21 12:25:00,322,No,0,None,Car,U26,TRUE,TRUE,Gate3,Gate1,Regular,TRUE,Extended stay,Debra Berry,597.059.4539x0139,Maruti Suzuki,Baleno,Green
+KA60YX2614,2025-02-14 15:28:00,2025-02-14 20:23:00,295,No,0,None,Car,O1,TRUE,TRUE,Gate1,Gate1,Regular,FALSE,Parked incorrectly,Latoya Nunez,673.370.0871x83535,Toyota,Fortuner,Blue
+MH47BU7490,2025-03-06 07:10:00,2025-03-06 10:54:00,224,No,0,None,Car,U23,TRUE,FALSE,Gate3,Gate3,VIP,TRUE,Extended stay,Victoria Martinez,(582)478-0763x57429,Mahindra,XUV300,Black
+MH54DM9335,2025-04-09 14:14:00,2025-04-09 21:55:00,461,Yes,230.5,None,TwoWheeler,X27,FALSE,TRUE,Gate1,Gate3,Regular,FALSE,Fast exit,Andre Williams,(049)810-0597x435,Hyundai,Venue,Red
+DL78KT4988,2025-01-21 08:49:00,2025-01-21 14:06:00,317,No,0,None,Truck,T8,TRUE,TRUE,Gate3,Gate2,VIP,TRUE,Extended stay,Megan Oliver,(816)940-8355x1661,Hyundai,Verna,Blue
+MH51RX1392,2025-03-17 16:07:00,2025-03-17 22:26:00,379,Yes,189.5,UPI,TwoWheeler,S28,FALSE,TRUE,Gate3,Gate1,Regular,FALSE,Fast exit,James Lee,001-413-959-5730x81912,Honda,City,Red
+KA74FE8966,2025-03-08 19:42:00,2025-03-08 22:53:00,191,No,0,None,Car,Q12,TRUE,FALSE,Gate2,Gate3,Regular,TRUE,Extended stay,Laura Roberts,(704)009-7666x3413,Toyota,Corolla,Green
+TN56VK8735,2025-03-12 08:42:00,2025-03-12 15:38:00,416,Yes,208,CreditCard,Truck,W11,TRUE,TRUE,Gate1,Gate1,Visitor,TRUE,Parked incorrectly,James Dean,(346)936-9663x38805,Tata,Altroz,Green
+KA67QT8250,2025-02-18 10:56:00,2025-02-18 17:07:00,371,No,0,None,TwoWheeler,D12,TRUE,TRUE,Gate1,Gate2,Visitor,FALSE,Fast exit,Arthur Hunter,819-816-8658,Maruti Suzuki,Baleno,White
+MH34NH5535,2025-01-16 16:36:00,2025-01-16 20:03:00,207,Yes,103.5,UPI,TwoWheeler,Y10,TRUE,FALSE,Gate2,Gate2,VIP,TRUE,Extended stay,Jerome Armstrong,+1-157-012-4978,Tata,Harrier,Black
+TN81OB9969,2025-04-23 18:45:00,2025-04-23 21:15:00,150,Yes,75,Cash,Car,F12,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,,Amber Dixon,001-217-385-4289,Tata,Altroz,Silver
+TN76UX2134,2025-03-27 17:18:00,2025-03-27 19:21:00,123,Yes,61.5,Cash,Truck,E7,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,,Gerald Tucker,054-946-4790x10148,Toyota,Corolla,Red
+KA66PH2058,2025-01-12 11:50:00,2025-01-12 12:56:00,66,No,0,None,TwoWheeler,E22,TRUE,FALSE,Gate2,Gate3,VIP,FALSE,Fast exit,Paul Gordon,(716)991-7341x692,Maruti Suzuki,Baleno,Blue
+TN85EM6576,2025-01-11 06:00:00,2025-01-11 06:37:00,37,No,0,None,Car,U15,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,,Cheryl Wright,(536)263-6597x5448,Hyundai,i20,Silver
+KA82YE1850,2025-04-19 15:10:00,2025-04-19 19:28:00,258,No,0,None,Car,W9,TRUE,TRUE,Gate1,Gate3,Visitor,FALSE,Fast exit,Tracey Hernandez,237-430-0862x117,Mahindra,Scorpio,Blue
+DL21AT9170,2025-02-07 07:06:00,2025-02-07 10:56:00,230,No,0,None,Car,D16,TRUE,FALSE,Gate1,Gate2,Visitor,FALSE,,Carolyn Martinez,031-856-3971x9057,Toyota,Camry,Grey
+KA89UJ1160,2025-04-13 09:51:00,2025-04-13 13:40:00,229,Yes,114.5,CreditCard,TwoWheeler,W29,TRUE,FALSE,Gate1,Gate3,Visitor,FALSE,Parked incorrectly,Dennis Bailey,913-048-5138x82452,Mahindra,Scorpio,Blue
+DL70AP5733,2025-02-15 09:53:00,2025-02-15 12:54:00,181,No,0,None,Truck,Q9,TRUE,FALSE,Gate2,Gate2,Visitor,TRUE,Parked incorrectly,Jennifer Brown,967.890.3068,Toyota,Innova,Silver
+MH21YC2858,2025-02-13 09:28:00,2025-02-13 14:45:00,317,No,0,None,Truck,I19,TRUE,TRUE,Gate3,Gate3,Regular,FALSE,Extended stay,Dr. Allison Hill,001-736-241-8152x3929,Tata,Nexon,Blue
+KA83QJ3188,2025-03-16 17:19:00,2025-03-16 21:11:00,232,No,0,None,Car,L10,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,,Richard Davis,592.629.7944,Tata,Harrier,Red
+TN52IF6162,2025-04-04 11:17:00,2025-04-04 12:11:00,54,Yes,27,CreditCard,TwoWheeler,M30,TRUE,FALSE,Gate3,Gate2,Visitor,TRUE,Parked incorrectly,Gilbert Harvey,(303)365-2712,Honda,City,Black
+KA28WA8342,2025-02-28 06:20:00,2025-02-28 08:13:00,113,Yes,56.5,CreditCard,TwoWheeler,E28,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Extended stay,Megan Carter,+1-977-850-7194x493,Honda,CR-V,Grey
+DL90VM9707,2025-01-20 06:51:00,2025-01-20 14:33:00,462,No,0,None,Car,I29,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,Parked incorrectly,Kayla Smith,(296)510-9812,Mahindra,Scorpio,White
+TN88EH5910,2025-02-07 07:36:00,2025-02-07 09:38:00,122,Yes,61,None,Car,R17,TRUE,FALSE,Gate3,Gate3,VIP,FALSE,Parked incorrectly,George Rodriguez,+1-438-639-4410x8142,Mahindra,Scorpio,Silver
+MH69JL9046,2025-03-26 16:48:00,2025-03-27 00:27:00,459,No,0,None,TwoWheeler,K8,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Extended stay,Jessica Robinson,532-508-0245x188,Hyundai,Verna,Silver
+TN38US3166,2025-02-05 11:39:00,2025-02-05 15:05:00,206,No,0,None,TwoWheeler,G6,TRUE,FALSE,Gate2,Gate3,VIP,FALSE,,Micheal Carter,440-171-2305x4579,Maruti Suzuki,Swift,White
+DL51WY2383,2025-04-14 06:19:00,2025-04-14 08:31:00,132,Yes,66,CreditCard,TwoWheeler,D17,TRUE,FALSE,Gate2,Gate2,Visitor,FALSE,Extended stay,Rebecca Powell,248.494.6484x5240,Ford,Aspire,Blue
+KA29TN4764,2025-03-09 07:11:00,2025-03-09 12:33:00,322,No,0,None,Truck,H19,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Parked incorrectly,Richard Watson,(418)810-9695,Maruti Suzuki,Dzire,Green
+MH88MA8153,2025-03-05 12:40:00,2025-03-05 15:43:00,183,Yes,91.5,Cash,TwoWheeler,C8,TRUE,FALSE,Gate1,Gate1,Regular,FALSE,Parked incorrectly,Kathryn White,271-692-8555x42860,Honda,CR-V,Grey
+TN80AZ3555,2025-01-21 19:39:00,2025-01-22 02:25:00,406,No,0,None,Truck,U26,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,Parked incorrectly,Debra Campos,480.847.5180x5777,Maruti Suzuki,Swift,Black
+DL13PO3459,2025-03-20 14:08:00,2025-03-20 21:24:00,436,Yes,218,Cash,Truck,T3,TRUE,TRUE,Gate2,Gate1,Visitor,TRUE,Parked incorrectly,Veronica Rose,872.165.3307x398,Tata,Safari,Silver
+DL80UI2537,2025-04-24 15:54:00,2025-04-24 19:40:00,226,No,0,None,Truck,D14,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Extended stay,David Huang,(471)135-6851,Tata,Harrier,Blue
+TN60UA3984,2025-04-13 20:08:00,2025-04-14 00:51:00,283,No,0,None,Car,G9,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Fast exit,Sheila Bell,(112)614-4516x75548,Hyundai,Verna,Green
+TN55AI3359,2025-03-12 12:35:00,2025-03-12 15:09:00,154,No,0,None,Car,A27,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Parked incorrectly,Donald Martin,089.795.7303x2719,Honda,City,Silver
+MH45XH4459,2025-03-11 20:12:00,2025-03-11 21:25:00,73,Yes,36.5,None,TwoWheeler,Q2,FALSE,FALSE,Gate3,Gate1,Regular,TRUE,Parked incorrectly,Amber Davis,+1-221-281-5653,Ford,Aspire,Grey
+KA62JJ9376,2025-04-11 11:09:00,2025-04-11 14:03:00,174,Yes,87,UPI,Truck,T21,TRUE,FALSE,Gate1,Gate3,Visitor,FALSE,Fast exit,Jason Garcia,(563)197-9415,Maruti Suzuki,Celerio,Grey
+MH43NS6251,2025-01-19 12:01:00,2025-01-19 16:05:00,244,Yes,122,UPI,Truck,R23,TRUE,TRUE,Gate3,Gate1,VIP,FALSE,,Katherine Scott,879-226-0771x31198,Maruti Suzuki,Dzire,Blue
+KA26JQ9045,2025-04-16 19:49:00,2025-04-17 00:07:00,258,Yes,129,CreditCard,Car,M25,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,Extended stay,Billy Collins,(037)406-1858,Honda,CR-V,Red
+DL60ZI5718,2025-04-27 09:07:00,2025-04-27 13:05:00,238,Yes,119,CreditCard,Truck,P1,TRUE,FALSE,Gate1,Gate2,VIP,TRUE,Extended stay,April Myers,051.552.6303x79961,Toyota,Camry,Silver
+TN37IJ1273,2025-04-07 13:10:00,2025-04-07 18:15:00,305,Yes,152.5,UPI,Truck,M30,TRUE,TRUE,Gate3,Gate1,VIP,TRUE,Fast exit,Joshua Calhoun,352-796-9315,Hyundai,Creta,Black
+TN19DY4503,2025-02-15 07:25:00,2025-02-15 14:52:00,447,No,0,None,Truck,T23,TRUE,TRUE,Gate1,Gate1,Regular,FALSE,Extended stay,Jason Davis,+1-794-930-5204x716,Maruti Suzuki,Dzire,White
+MH58IR8607,2025-03-19 16:44:00,2025-03-19 22:35:00,351,No,0,None,Car,X7,TRUE,TRUE,Gate1,Gate3,Regular,TRUE,Parked incorrectly,Debbie Hernandez,(993)507-0582,Tata,Nexon,Green
+MH49AN9521,2025-02-19 11:07:00,2025-02-19 13:21:00,134,Yes,67,Cash,TwoWheeler,W10,TRUE,FALSE,Gate1,Gate2,VIP,TRUE,Parked incorrectly,Richard Barker,565-691-4424x643,Honda,Civic,Blue
+DL95LS3276,2025-01-15 07:24:00,2025-01-15 12:25:00,301,Yes,150.5,UPI,Truck,P12,FALSE,TRUE,Gate2,Gate1,Regular,TRUE,Parked incorrectly,Brianna Howell,001-591-041-8864,Hyundai,Verna,Red
+DL37IT6485,2025-02-04 18:44:00,2025-02-05 00:03:00,319,No,0,None,TwoWheeler,Y14,TRUE,TRUE,Gate3,Gate3,Regular,TRUE,Extended stay,Dale Brooks,241.940.1539,Tata,Harrier,Black
+DL15RI1675,2025-03-14 17:34:00,2025-03-15 00:01:00,387,Yes,193.5,CreditCard,Car,N14,FALSE,TRUE,Gate1,Gate3,Regular,FALSE,Extended stay,Thomas Ryan,1828610625,Ford,Figo,Silver
+MH44QN3959,2025-03-03 10:03:00,2025-03-03 15:05:00,302,No,0,None,Truck,J8,TRUE,TRUE,Gate3,Gate2,VIP,TRUE,Fast exit,Chase Jenkins,001-523-845-7004x726,Maruti Suzuki,Baleno,Blue
+MH16UI9581,2025-02-05 11:22:00,2025-02-05 18:47:00,445,Yes,222.5,None,TwoWheeler,L25,TRUE,TRUE,Gate3,Gate1,Visitor,TRUE,Extended stay,Adriana Thomas,353-705-2561,Mahindra,Thar,Silver
+DL54MY8047,2025-02-08 09:18:00,2025-02-08 14:47:00,329,Yes,164.5,UPI,Truck,K20,TRUE,TRUE,Gate1,Gate2,Visitor,TRUE,Parked incorrectly,Bailey Schwartz,+1-278-254-1955x77172,Toyota,Corolla,Black
+TN77HC3435,2025-03-27 13:43:00,2025-03-27 17:49:00,246,Yes,123,UPI,Truck,I2,TRUE,TRUE,Gate1,Gate2,Regular,TRUE,Extended stay,Jessica Cobb,1540066687,Toyota,Innova,Black
+TN98ZJ6151,2025-02-11 16:21:00,2025-02-11 22:24:00,363,No,0,None,Truck,K8,TRUE,TRUE,Gate1,Gate3,Regular,FALSE,Parked incorrectly,Jeffrey Schneider,(336)593-7971x15669,Honda,Civic,Red
+TN42QL3513,2025-03-13 08:08:00,2025-03-13 09:04:00,56,No,0,None,TwoWheeler,N5,TRUE,FALSE,Gate3,Gate1,Regular,TRUE,Fast exit,Anne Roberts MD,514.277.8458,Toyota,Fortuner,Red
+KA24ZS8139,2025-04-04 11:10:00,2025-04-04 11:53:00,43,Yes,21.5,None,Truck,D24,TRUE,FALSE,Gate1,Gate2,Visitor,TRUE,Extended stay,Michael Watkins,(469)934-4178x64110,Honda,CR-V,Silver
+MH18KL7098,2025-02-13 11:00:00,2025-02-13 13:59:00,179,Yes,89.5,UPI,Car,X20,TRUE,FALSE,Gate3,Gate2,Visitor,FALSE,Extended stay,Lauren Rodgers,(502)031-4434x8633,Hyundai,Verna,Grey
+TN16YH4388,2025-03-15 19:51:00,2025-03-15 22:17:00,146,Yes,73,Cash,TwoWheeler,S16,TRUE,FALSE,Gate1,Gate3,Visitor,TRUE,Fast exit,Stacy Francis,287.500.3848x527,Tata,Altroz,Grey
+TN59JA3162,2025-01-25 08:51:00,2025-01-25 13:21:00,270,Yes,135,UPI,Car,L8,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Parked incorrectly,Antonio Summers,940-088-1506,Maruti Suzuki,Swift,White
+KA30FF5794,2025-03-19 13:36:00,2025-03-19 14:08:00,32,Yes,16,None,Truck,Q13,TRUE,FALSE,Gate2,Gate3,VIP,FALSE,Parked incorrectly,Jennifer Hall,(783)456-3912,Mahindra,XUV700,Silver
+KA28TR9584,2025-02-24 06:14:00,2025-02-24 07:23:00,69,No,0,None,TwoWheeler,D17,TRUE,FALSE,Gate1,Gate1,Regular,FALSE,,Steve Davis,(732)762-1662x52464,Toyota,Innova,Blue
+TN10AB3886,2025-01-19 10:28:00,2025-01-19 13:05:00,157,No,0,None,Truck,X4,TRUE,FALSE,Gate3,Gate2,Regular,FALSE,Extended stay,Kevin Williams,634-213-4807x646,Ford,Aspire,Blue
+KA55FS7392,2025-03-22 13:54:00,2025-03-22 16:52:00,178,No,0,None,TwoWheeler,Q22,FALSE,FALSE,Gate3,Gate1,Regular,TRUE,Parked incorrectly,Brooke Roberts,481-349-8098x181,Maruti Suzuki,Baleno,Red
+DL73JZ4953,2025-03-08 19:41:00,2025-03-08 22:09:00,148,No,0,None,Truck,S10,FALSE,FALSE,Gate3,Gate2,Visitor,FALSE,,Nicole Becker,6865658665,Toyota,Fortuner,Green
+MH25AU8056,2025-02-08 11:20:00,2025-02-08 16:22:00,302,Yes,151,CreditCard,Truck,X5,TRUE,TRUE,Gate2,Gate2,Visitor,TRUE,Parked incorrectly,Carrie Bell,5201567337,Ford,Endeavour,Green
+DL29QG6960,2025-03-05 11:52:00,2025-03-05 12:34:00,42,Yes,21,None,Truck,T21,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,Fast exit,Kenneth Gill,(356)651-4610,Ford,Endeavour,White
+MH83GW1426,2025-02-17 11:49:00,2025-02-17 15:26:00,217,No,0,None,TwoWheeler,G8,TRUE,FALSE,Gate3,Gate2,Regular,TRUE,Parked incorrectly,Joseph Kramer,001-967-921-2041x34603,Hyundai,i20,White
+TN66RL4674,2025-02-14 14:12:00,2025-02-14 18:14:00,242,Yes,121,CreditCard,TwoWheeler,W20,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,,Jessica Sawyer,659.476.7306x5466,Tata,Altroz,Black
+KA36PH6117,2025-04-02 19:04:00,2025-04-03 00:03:00,299,Yes,149.5,UPI,TwoWheeler,M29,TRUE,TRUE,Gate1,Gate2,Visitor,TRUE,,Joshua King,726.341.8093x05164,Toyota,Corolla,White
+MH28SG3124,2025-02-26 17:36:00,2025-02-27 00:57:00,441,Yes,220.5,Cash,Truck,Z18,TRUE,TRUE,Gate3,Gate2,VIP,TRUE,,Allen Lutz,945-082-7240x114,Tata,Safari,Blue
+MH91UZ4285,2025-02-07 15:08:00,2025-02-07 22:18:00,430,No,0,None,Truck,I9,TRUE,TRUE,Gate2,Gate1,Visitor,FALSE,Fast exit,Robert Foster,001-287-946-6874x568,Hyundai,Venue,Grey
+MH30OX1717,2025-01-02 14:42:00,2025-01-02 21:37:00,415,No,0,None,Car,X17,TRUE,TRUE,Gate1,Gate3,Visitor,TRUE,,Jacob Oconnor,+1-797-352-7481x387,Hyundai,Venue,Blue
+MH89JO9472,2025-01-01 19:19:00,2025-01-02 00:35:00,316,No,0,None,Car,F18,TRUE,TRUE,Gate2,Gate1,Regular,FALSE,Fast exit,William Daniel,9152102546,Mahindra,XUV300,Red
+KA65NZ3959,2025-04-07 10:41:00,2025-04-07 12:19:00,98,No,0,None,Truck,N14,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Fast exit,Steven Walter,+1-177-942-9171,Ford,Aspire,Green
+TN63GN1471,2025-01-07 15:28:00,2025-01-07 21:20:00,352,Yes,176,None,Car,F8,TRUE,TRUE,Gate2,Gate3,VIP,TRUE,,Sara Weaver,001-333-401-8501x162,Toyota,Innova,Black
+KA78RA9570,2025-04-15 08:14:00,2025-04-15 14:47:00,393,No,0,None,TwoWheeler,Y9,TRUE,TRUE,Gate2,Gate1,Visitor,TRUE,Parked incorrectly,Catherine Landry,(304)790-7209x29012,Tata,Nexon,Green
+MH46XP3511,2025-02-22 16:06:00,2025-02-22 18:12:00,126,No,0,None,TwoWheeler,P27,TRUE,FALSE,Gate1,Gate3,VIP,FALSE,,Kyle Lewis,+1-946-310-6044x921,Maruti Suzuki,Baleno,Silver
+MH46YH3530,2025-03-08 15:53:00,2025-03-08 18:34:00,161,Yes,80.5,Cash,Truck,Q11,TRUE,FALSE,Gate3,Gate1,Regular,FALSE,Parked incorrectly,Mrs. Courtney Garcia DDS,(710)536-8954,Toyota,Innova,Green
+DL87MB5603,2025-04-07 20:07:00,2025-04-07 23:09:00,182,Yes,91,Cash,TwoWheeler,V24,TRUE,FALSE,Gate1,Gate1,VIP,TRUE,,Craig Peters,408-831-4492x39525,Mahindra,Thar,Silver
+DL86MT3610,2025-03-17 08:46:00,2025-03-17 12:02:00,196,Yes,98,CreditCard,Car,S14,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Debra Schmidt,9431461744,Mahindra,Scorpio,Red
+KA79YO9437,2025-04-20 14:16:00,2025-04-20 20:49:00,393,Yes,196.5,UPI,Truck,K3,TRUE,TRUE,Gate1,Gate2,Regular,FALSE,Parked incorrectly,Sarah Mason,+1-194-495-8190,Mahindra,XUV300,Green
+KA75BD9059,2025-04-25 14:26:00,2025-04-25 17:29:00,183,No,0,None,TwoWheeler,X25,TRUE,FALSE,Gate1,Gate1,VIP,TRUE,,Jessica Baird,+1-739-010-7127,Mahindra,Scorpio,Red
+KA91YD6695,2025-03-07 12:05:00,2025-03-07 13:46:00,101,No,0,None,Car,I25,TRUE,FALSE,Gate3,Gate3,Regular,FALSE,Extended stay,John Chang,001-327-397-5733x90663,Toyota,Camry,Black
+DL28ZP8252,2025-04-05 15:56:00,2025-04-05 19:32:00,216,No,0,None,Truck,S14,TRUE,FALSE,Gate1,Gate1,Regular,FALSE,,Stephanie Allen,(707)684-3857,Maruti Suzuki,Baleno,Blue
+DL75NI4824,2025-01-14 11:16:00,2025-01-14 17:20:00,364,No,0,None,TwoWheeler,N2,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,Parked incorrectly,William Liu,+1-962-694-1835,Hyundai,Creta,Red
+MH26CJ8517,2025-01-28 15:55:00,2025-01-28 18:42:00,167,No,0,None,Car,A30,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,,Sheila Simmons,001-300-159-9994,Ford,Endeavour,Silver
+KA33GR3246,2025-04-23 15:17:00,2025-04-23 20:57:00,340,No,0,None,Car,J3,TRUE,TRUE,Gate1,Gate2,VIP,TRUE,,Samuel Wood,001-858-261-8069x38841,Maruti Suzuki,Baleno,Grey
+MH19NF4304,2025-03-28 20:59:00,2025-03-28 23:53:00,174,Yes,87,None,Truck,Z9,TRUE,FALSE,Gate2,Gate1,Regular,TRUE,Parked incorrectly,James Smith,+1-160-495-0401x13985,Honda,City,Silver
+DL30FG9699,2025-02-22 19:09:00,2025-02-22 20:51:00,102,No,0,None,Car,L24,TRUE,FALSE,Gate2,Gate1,Regular,TRUE,Parked incorrectly,Charles Burns,(305)860-3216,Maruti Suzuki,Baleno,Blue
+DL52FM4603,2025-02-10 18:06:00,2025-02-10 22:53:00,287,No,0,None,TwoWheeler,R16,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,Fast exit,Andrew Morton,+1-403-955-9376x60515,Toyota,Corolla,Blue
+KA87XP5551,2025-02-28 14:26:00,2025-02-28 16:20:00,114,Yes,57,Cash,Car,F7,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Parked incorrectly,Stephanie Clark,210-184-8946x76167,Ford,Figo,Blue
+KA40EO6660,2025-01-18 19:40:00,2025-01-18 23:54:00,254,No,0,None,TwoWheeler,A1,TRUE,TRUE,Gate1,Gate3,Regular,TRUE,Extended stay,Mary Espinoza,5661721956,Mahindra,XUV700,Green
+DL73BD9542,2025-04-25 09:38:00,2025-04-25 12:26:00,168,Yes,84,None,Car,H28,FALSE,FALSE,Gate3,Gate2,VIP,TRUE,Fast exit,Jennifer Mendoza,(338)663-0667,Maruti Suzuki,Swift,Black
+KA81KJ8403,2025-02-16 08:27:00,2025-02-16 13:56:00,329,No,0,None,TwoWheeler,K14,TRUE,TRUE,Gate3,Gate2,VIP,FALSE,Fast exit,Kenneth Gregory,(497)123-3379x92119,Honda,Civic,Black
+MH93RS1582,2025-04-17 08:00:00,2025-04-17 09:12:00,72,No,0,None,TwoWheeler,D23,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Parked incorrectly,Tiffany Richmond,001-610-060-7040x97510,Toyota,Camry,Green
+MH58LT3337,2025-02-02 16:22:00,2025-02-02 20:36:00,254,No,0,None,Truck,K6,TRUE,TRUE,Gate3,Gate3,Visitor,TRUE,Parked incorrectly,Richard Higgins,(533)408-0797x25958,Tata,Harrier,Grey
+TN47RP3708,2025-04-23 06:58:00,2025-04-23 11:45:00,287,Yes,143.5,None,Truck,O23,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,Parked incorrectly,Andrea Mueller,788.371.5217x40375,Maruti Suzuki,Swift,White
+DL51FA5996,2025-02-04 11:27:00,2025-02-04 12:29:00,62,No,0,None,Truck,L3,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,Extended stay,William Gregory,001-429-726-9016x31566,Maruti Suzuki,Dzire,Black
+DL34UZ3661,2025-04-19 16:51:00,2025-04-19 20:45:00,234,Yes,117,UPI,Truck,A8,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,,Gabriel Diaz,361-950-4037,Maruti Suzuki,Celerio,Red
+KA49ZI8637,2025-04-07 11:58:00,2025-04-07 14:25:00,147,Yes,73.5,UPI,TwoWheeler,T30,TRUE,FALSE,Gate3,Gate1,Visitor,FALSE,Fast exit,Timothy Massey,(527)620-5844x6902,Mahindra,Thar,Green
+TN85AL1440,2025-02-17 10:18:00,2025-02-17 15:44:00,326,Yes,163,UPI,Truck,J15,TRUE,TRUE,Gate3,Gate1,Regular,TRUE,Fast exit,Teresa Figueroa,8861348486,Honda,City,Blue
+DL30XM2790,2025-04-05 19:39:00,2025-04-05 21:01:00,82,No,0,None,Car,J3,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,,Melissa Davis,096.103.2272,Maruti Suzuki,Celerio,Silver
+KA11TY7898,2025-03-03 08:47:00,2025-03-03 14:35:00,348,Yes,174,Cash,Car,Y30,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Christopher Newman,451.940.0895,Mahindra,Thar,Black
+DL85AX4734,2025-02-23 16:13:00,2025-02-23 23:43:00,450,Yes,225,CreditCard,Truck,R29,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,,Brandy Johnson,001-587-013-6526x509,Tata,Nexon,Silver
+DL18SH1293,2025-01-27 18:29:00,2025-01-27 23:45:00,316,No,0,None,Car,P19,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,Fast exit,Danielle Stone,681.045.8218,Tata,Altroz,White
+MH18MR6719,2025-01-01 20:44:00,2025-01-02 03:14:00,390,No,0,None,Truck,G28,TRUE,TRUE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Margaret Marshall,7340970119,Ford,EcoSport,Black
+TN72FM2178,2025-04-16 16:33:00,2025-04-16 18:52:00,139,Yes,69.5,UPI,Car,O8,TRUE,FALSE,Gate1,Gate2,Regular,FALSE,Fast exit,Ralph Wilson,207.477.6172x3173,Maruti Suzuki,Celerio,White
+TN32NG9842,2025-03-14 20:37:00,2025-03-14 23:47:00,190,Yes,95,None,TwoWheeler,D20,TRUE,FALSE,Gate3,Gate3,Visitor,FALSE,Fast exit,Patrick Payne,(836)588-8141,Maruti Suzuki,Dzire,White
+DL92AD5768,2025-04-22 13:40:00,2025-04-22 14:39:00,59,Yes,29.5,CreditCard,TwoWheeler,R12,TRUE,FALSE,Gate1,Gate1,VIP,FALSE,Fast exit,Jessica Walker,068-161-4570x732,Mahindra,Thar,Green
+TN41IG1123,2025-01-20 06:58:00,2025-01-20 13:26:00,388,Yes,194,CreditCard,Truck,A30,TRUE,TRUE,Gate3,Gate2,VIP,TRUE,Parked incorrectly,Thomas Hale,001-386-688-3189x246,Maruti Suzuki,Celerio,Green
+DL68YL9905,2025-03-12 11:06:00,2025-03-12 14:07:00,181,No,0,None,Truck,F3,TRUE,FALSE,Gate2,Gate3,VIP,FALSE,Extended stay,Stephanie Bryant,001-955-641-6604,Toyota,Fortuner,White
+KA11UC4975,2025-04-18 07:26:00,2025-04-18 07:58:00,32,No,0,None,Car,Q8,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Parked incorrectly,Kimberly Williams,297.764.4508x44959,Ford,Endeavour,Green
+DL58FP7631,2025-04-02 12:59:00,2025-04-02 20:32:00,453,Yes,226.5,UPI,Truck,I17,TRUE,TRUE,Gate1,Gate3,Visitor,FALSE,,Ms. Abigail Jones,(814)959-2721,Tata,Safari,Grey
+MH81MD6529,2025-04-13 12:53:00,2025-04-13 16:18:00,205,No,0,None,Car,Y23,TRUE,FALSE,Gate3,Gate2,Regular,FALSE,Extended stay,Steven Johnson,807.785.0661x2144,Toyota,Innova,Green
+TN82QD8452,2025-04-22 17:55:00,2025-04-22 20:33:00,158,No,0,None,Truck,N10,TRUE,FALSE,Gate3,Gate1,Regular,FALSE,,Chad Smith,+1-287-810-1403x3979,Toyota,Innova,Green
+TN75LS5409,2025-04-24 15:40:00,2025-04-24 22:26:00,406,Yes,203,CreditCard,Car,X8,TRUE,TRUE,Gate2,Gate3,VIP,TRUE,,Gary Roth,+1-730-202-9571x494,Ford,EcoSport,Grey
+DL45BZ1786,2025-04-24 15:34:00,2025-04-24 18:39:00,185,No,0,None,TwoWheeler,H25,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Fast exit,Ashley Lewis,+1-007-990-6006x0752,Hyundai,Creta,Grey
+TN70DE3514,2025-02-01 13:30:00,2025-02-01 20:06:00,396,No,0,None,Truck,W4,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,Parked incorrectly,Sarah Figueroa,+1-873-861-3126x394,Mahindra,Thar,Blue
+MH86MD5392,2025-03-23 10:16:00,2025-03-23 10:45:00,29,Yes,14.5,CreditCard,Truck,U11,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,Fast exit,Elizabeth Moore,308-989-3278x162,Honda,Civic,White
+DL90GF3245,2025-01-10 16:31:00,2025-01-10 22:02:00,331,Yes,165.5,CreditCard,Truck,H8,FALSE,TRUE,Gate3,Gate3,Visitor,FALSE,Extended stay,Crystal Castro,474.234.9853x441,Ford,Figo,White
+MH13NF2320,2025-04-16 20:13:00,2025-04-16 21:27:00,74,No,0,None,Truck,E28,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,,Kenneth Hernandez,433-869-0376x256,Honda,Civic,Blue
+TN33CP2624,2025-03-14 08:40:00,2025-03-14 11:10:00,150,Yes,75,CreditCard,TwoWheeler,W12,TRUE,FALSE,Gate1,Gate1,Regular,TRUE,Parked incorrectly,Nicholas Kirby,344.702.8409,Mahindra,XUV700,Green
+KA27MP3820,2025-03-23 16:09:00,2025-03-23 19:27:00,198,Yes,99,UPI,TwoWheeler,O11,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Fast exit,Philip Hughes,+1-580-650-6720x33492,Ford,Endeavour,Black
+KA97HQ6320,2025-01-10 19:37:00,2025-01-11 02:00:00,383,Yes,191.5,UPI,TwoWheeler,J29,TRUE,TRUE,Gate2,Gate1,Regular,FALSE,,Corey Juarez,001-474-824-9636x142,Tata,Safari,Green
+DL15WL1839,2025-01-20 19:28:00,2025-01-21 01:53:00,385,Yes,192.5,CreditCard,TwoWheeler,G24,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,,Joseph Blake,(670)870-5838,Honda,City,Silver
+DL74GV7584,2025-04-06 11:19:00,2025-04-06 15:22:00,243,Yes,121.5,Cash,Car,Y29,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,Fast exit,Tonya Torres,+1-976-265-8013x779,Honda,Accord,Blue
+KA98EB7028,2025-04-15 11:11:00,2025-04-15 14:38:00,207,No,0,None,TwoWheeler,T30,TRUE,FALSE,Gate3,Gate1,Regular,TRUE,Parked incorrectly,James Tran,001-398-305-0348,Honda,CR-V,Red
+MH67PP2059,2025-01-14 12:23:00,2025-01-14 14:09:00,106,No,0,None,Truck,V24,TRUE,FALSE,Gate3,Gate2,Visitor,FALSE,Fast exit,Amy Marquez,+1-779-280-8012x278,Ford,Endeavour,Green
+DL58CV8184,2025-02-15 11:45:00,2025-02-15 12:14:00,29,Yes,14.5,CreditCard,TwoWheeler,E24,TRUE,FALSE,Gate2,Gate1,Visitor,TRUE,Fast exit,Sharon Jones,5843825866,Tata,Altroz,Grey
+TN61BN8614,2025-03-13 14:38:00,2025-03-13 20:25:00,347,Yes,173.5,CreditCard,TwoWheeler,P18,TRUE,TRUE,Gate3,Gate1,Visitor,TRUE,Extended stay,James Austin,135.783.1707x39977,Maruti Suzuki,Dzire,Blue
+TN25XQ1659,2025-03-28 20:56:00,2025-03-29 01:20:00,264,Yes,132,None,Truck,W21,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Extended stay,Eric Farrell,(899)060-3226x54682,Maruti Suzuki,Swift,Red
+DL81IP7263,2025-04-22 10:34:00,2025-04-22 15:51:00,317,No,0,None,Truck,J3,TRUE,TRUE,Gate3,Gate2,Regular,TRUE,Fast exit,Shane Thomas,(439)932-3233,Hyundai,Venue,Silver
+KA59WD7808,2025-01-03 08:29:00,2025-01-03 09:19:00,50,Yes,25,CreditCard,Truck,C21,TRUE,FALSE,Gate1,Gate1,Visitor,FALSE,Parked incorrectly,Elizabeth Reid,282.313.9057x2709,Toyota,Fortuner,Blue
+TN15HW4258,2025-03-06 19:24:00,2025-03-07 03:23:00,479,Yes,239.5,Cash,TwoWheeler,T8,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,,Andrew Conway,+1-976-898-9588x77067,Tata,Harrier,Silver
+KA28DO9387,2025-03-25 09:52:00,2025-03-25 12:41:00,169,No,0,None,Truck,T1,TRUE,FALSE,Gate1,Gate3,Visitor,FALSE,Fast exit,Mrs. Melissa Figueroa,+1-708-452-5039x38195,Mahindra,Scorpio,Silver
+DL38WG4458,2025-01-09 10:44:00,2025-01-09 15:53:00,309,No,0,None,Car,X19,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Extended stay,Benjamin Thompson,001-288-872-3960x4171,Honda,Civic,Green
+TN50UF8394,2025-02-03 18:08:00,2025-02-03 23:07:00,299,No,0,None,Car,A2,TRUE,TRUE,Gate3,Gate3,VIP,FALSE,Parked incorrectly,Jonathan Rose,950.289.2429x4186,Tata,Safari,Grey
+TN39ML8105,2025-01-19 18:41:00,2025-01-20 00:53:00,372,No,0,None,Car,W14,TRUE,TRUE,Gate1,Gate2,VIP,TRUE,Extended stay,Jeremy Baker,211-177-8690x7137,Maruti Suzuki,Baleno,Silver
+TN36EU7569,2025-03-23 12:15:00,2025-03-23 16:37:00,262,Yes,131,None,Car,C11,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,Fast exit,Nicholas Conner,001-208-406-1048x711,Maruti Suzuki,Dzire,White
+KA20TV8562,2025-01-11 08:15:00,2025-01-11 14:35:00,380,Yes,190,CreditCard,Truck,H28,FALSE,TRUE,Gate2,Gate2,Visitor,FALSE,Extended stay,Laura Alexander,748.671.1013,Toyota,Fortuner,Red
+KA79RD9086,2025-04-19 13:34:00,2025-04-19 19:47:00,373,Yes,186.5,UPI,Car,P30,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Fast exit,Luis Robinson,001-891-447-7903x583,Maruti Suzuki,Celerio,Grey
+MH24GP2915,2025-03-04 09:59:00,2025-03-04 11:34:00,95,No,0,None,Truck,S1,FALSE,FALSE,Gate2,Gate3,Regular,FALSE,Extended stay,Dillon Reyes,001-712-559-8116,Ford,Figo,White
+DL24UW1214,2025-01-23 13:33:00,2025-01-23 21:00:00,447,Yes,223.5,UPI,Truck,S19,TRUE,TRUE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Robert Williams,858.704.6878,Honda,City,Black
+TN53MG9404,2025-03-27 09:35:00,2025-03-27 15:23:00,348,No,0,None,TwoWheeler,K28,TRUE,TRUE,Gate3,Gate1,VIP,FALSE,Extended stay,Aaron Harris,5753897811,Ford,Figo,Red
+DL42OU5209,2025-04-07 12:40:00,2025-04-07 17:51:00,311,No,0,None,Truck,T1,FALSE,TRUE,Gate2,Gate2,Regular,TRUE,Fast exit,Zachary Garcia,471-900-5195,Mahindra,Scorpio,Black
+TN92CF3615,2025-02-27 14:15:00,2025-02-27 20:59:00,404,No,0,None,Car,F2,TRUE,TRUE,Gate2,Gate1,Visitor,TRUE,,Allison Young,(613)324-5997x759,Ford,Figo,Grey
+DL49PW6184,2025-02-25 09:55:00,2025-02-25 11:59:00,124,Yes,62,Cash,Truck,J12,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,Parked incorrectly,Amanda Robertson,851.578.6523x103,Ford,Figo,Blue
+DL95TY5821,2025-03-02 17:53:00,2025-03-02 22:59:00,306,Yes,153,None,Truck,U4,TRUE,TRUE,Gate3,Gate3,Visitor,FALSE,,Gregory Kline,001-381-048-0851x9596,Hyundai,Venue,Green
+TN51WH3585,2025-04-20 08:37:00,2025-04-20 09:59:00,82,Yes,41,None,Truck,L17,TRUE,FALSE,Gate2,Gate2,VIP,TRUE,Fast exit,David Williams,001-530-994-0603,Maruti Suzuki,Swift,Green
+DL23WJ5501,2025-04-06 14:05:00,2025-04-06 16:48:00,163,Yes,81.5,CreditCard,Truck,V16,TRUE,FALSE,Gate1,Gate2,Visitor,FALSE,Fast exit,Troy Poole,661.458.8727x44071,Tata,Altroz,Green
+TN19RD4737,2025-02-06 06:01:00,2025-02-06 11:33:00,332,Yes,166,None,Truck,Y6,TRUE,TRUE,Gate1,Gate3,Visitor,TRUE,Extended stay,Justin Evans,9108534712,Tata,Nexon,Grey
+TN88TO9364,2025-03-11 12:14:00,2025-03-11 14:51:00,157,No,0,None,Car,D8,TRUE,FALSE,Gate1,Gate3,Visitor,TRUE,Fast exit,Amy Hudson,(131)785-4552x011,Ford,Figo,Silver
+DL57WT6758,2025-02-24 06:21:00,2025-02-24 08:10:00,109,Yes,54.5,Cash,Car,B13,TRUE,FALSE,Gate2,Gate1,VIP,FALSE,Parked incorrectly,Joshua Mann,(117)114-5169,Ford,Aspire,Black
+DL68GH6451,2025-02-13 14:00:00,2025-02-13 15:30:00,90,No,0,None,TwoWheeler,I24,TRUE,FALSE,Gate3,Gate1,Regular,TRUE,Extended stay,Carolyn Robinson,+1-015-215-0194x1122,Tata,Altroz,Green
+MH51EW4594,2025-04-14 19:17:00,2025-04-15 01:17:00,360,No,0,None,Truck,A18,TRUE,TRUE,Gate3,Gate2,VIP,FALSE,Parked incorrectly,Savannah Thompson,824.650.6172,Maruti Suzuki,Baleno,Black
+TN73SF4352,2025-02-22 07:43:00,2025-02-22 12:48:00,305,No,0,None,Truck,B11,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,,Jordan Martin,001-398-313-5443x9085,Toyota,Fortuner,Grey
+DL10UY9939,2025-02-13 06:08:00,2025-02-13 07:29:00,81,Yes,40.5,None,Car,W13,TRUE,FALSE,Gate2,Gate1,VIP,TRUE,Parked incorrectly,Patricia Terry,176.119.8522x845,Hyundai,i20,White
+DL71CZ3915,2025-04-13 06:56:00,2025-04-13 13:32:00,396,No,0,None,Car,D28,TRUE,TRUE,Gate1,Gate2,VIP,FALSE,Fast exit,Raymond Wilson,001-941-227-4156x581,Maruti Suzuki,Dzire,Black
+KA52FL2279,2025-03-08 14:29:00,2025-03-08 18:27:00,238,No,0,None,Car,X5,TRUE,FALSE,Gate3,Gate2,Visitor,TRUE,Extended stay,Katherine Johnson,3886842721,Mahindra,XUV700,Red
+DL61DZ6198,2025-02-08 20:44:00,2025-02-09 03:45:00,421,Yes,210.5,None,Car,C16,TRUE,TRUE,Gate1,Gate3,VIP,FALSE,Parked incorrectly,Alan Hicks,001-629-842-1215x8280,Ford,Figo,Blue
+KA42XR8385,2025-04-10 09:00:00,2025-04-10 12:07:00,187,Yes,93.5,Cash,Truck,W30,TRUE,FALSE,Gate1,Gate2,VIP,FALSE,Parked incorrectly,Craig Williams,(258)225-3201,Hyundai,i20,Red
+KA58HG5391,2025-04-11 17:16:00,2025-04-11 23:49:00,393,Yes,196.5,CreditCard,TwoWheeler,T15,TRUE,TRUE,Gate2,Gate1,Regular,FALSE,,Denise Brown,020.318.1920,Honda,Civic,Grey
+DL22HQ4674,2025-03-06 14:07:00,2025-03-06 20:23:00,376,No,0,None,Truck,J7,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Fast exit,John Hernandez,5229188089,Ford,Endeavour,Red
+TN60WG8651,2025-03-23 15:13:00,2025-03-23 19:23:00,250,Yes,125,CreditCard,Truck,V6,TRUE,TRUE,Gate2,Gate3,VIP,FALSE,Fast exit,James Sanchez,3350850976,Toyota,Camry,Blue
+KA27FE8251,2025-01-15 20:26:00,2025-01-16 01:58:00,332,No,0,None,TwoWheeler,V17,TRUE,TRUE,Gate3,Gate2,Regular,TRUE,Fast exit,Matthew Hayes,+1-147-716-2359,Honda,Accord,Blue
+MH49JG5048,2025-03-06 06:54:00,2025-03-06 14:04:00,430,Yes,215,UPI,Truck,P16,TRUE,TRUE,Gate3,Gate1,Visitor,FALSE,Parked incorrectly,Walter Robinson,(536)996-0512,Tata,Harrier,Silver
+KA85IU2718,2025-03-16 18:48:00,2025-03-16 21:27:00,159,No,0,None,Truck,Q13,TRUE,FALSE,Gate2,Gate3,VIP,TRUE,Parked incorrectly,Jose Cole,(530)723-6787x4747,Tata,Harrier,Silver
+DL91LF5581,2025-02-08 10:49:00,2025-02-08 17:42:00,413,Yes,206.5,Cash,TwoWheeler,O1,TRUE,TRUE,Gate1,Gate1,Regular,FALSE,Parked incorrectly,Jacob Reilly,819-824-7868x197,Maruti Suzuki,Baleno,Red
+DL23QF7580,2025-04-16 14:15:00,2025-04-16 19:45:00,330,No,0,None,TwoWheeler,T11,FALSE,TRUE,Gate1,Gate1,Regular,FALSE,Parked incorrectly,Richard Haney,+1-703-667-3262x560,Tata,Harrier,Grey
+DL73RV5737,2025-03-02 17:30:00,2025-03-02 19:31:00,121,No,0,None,Car,A24,TRUE,FALSE,Gate2,Gate1,VIP,FALSE,Fast exit,Julian Lewis,1019744131,Maruti Suzuki,Dzire,Grey
+TN16BF3346,2025-02-22 12:17:00,2025-02-22 13:37:00,80,No,0,None,TwoWheeler,Z15,TRUE,FALSE,Gate2,Gate2,Regular,FALSE,Parked incorrectly,Kimberly Jackson,460.109.6316x405,Maruti Suzuki,Dzire,Black
+TN20BT1617,2025-04-10 09:17:00,2025-04-10 15:25:00,368,No,0,None,Truck,E6,TRUE,TRUE,Gate2,Gate3,Visitor,FALSE,Fast exit,Brian Barron,001-074-104-5819,Hyundai,Creta,Blue
+DL28IS7288,2025-02-05 10:52:00,2025-02-05 14:56:00,244,Yes,122,CreditCard,TwoWheeler,J28,TRUE,TRUE,Gate2,Gate3,VIP,FALSE,Extended stay,Joshua Nolan,823.672.4754x39092,Honda,CR-V,Silver
+TN59QN1834,2025-01-27 18:34:00,2025-01-27 21:08:00,154,Yes,77,CreditCard,TwoWheeler,E9,TRUE,FALSE,Gate1,Gate2,Regular,TRUE,,Steven Briggs,001-119-572-4367x999,Tata,Harrier,Blue
+MH70IU7647,2025-03-04 16:04:00,2025-03-04 19:51:00,227,Yes,113.5,Cash,Car,Y25,TRUE,FALSE,Gate2,Gate3,Regular,TRUE,Extended stay,Tiffany Mayer,851-237-2167,Honda,City,White
+MH21IZ5527,2025-01-27 15:02:00,2025-01-27 15:58:00,56,Yes,28,None,Truck,K2,TRUE,FALSE,Gate1,Gate3,VIP,TRUE,Fast exit,Brooke Butler,001-102-050-2893x187,Honda,City,Black
+KA65JS3139,2025-03-19 12:29:00,2025-03-19 16:17:00,228,Yes,114,UPI,TwoWheeler,A22,TRUE,FALSE,Gate3,Gate1,VIP,FALSE,Extended stay,Cody Orr,+1-631-335-9629x0048,Hyundai,Creta,Grey
+TN16YQ3647,2025-01-10 20:47:00,2025-01-10 23:28:00,161,No,0,None,Car,K22,TRUE,FALSE,Gate3,Gate2,VIP,FALSE,,Brian Young,+1-687-167-0807,Mahindra,Thar,Blue
+KA53JM5757,2025-04-13 06:28:00,2025-04-13 11:42:00,314,Yes,157,Cash,Car,R10,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Parked incorrectly,Jennifer Lopez,7014600101,Toyota,Innova,Red
+MH97WD4293,2025-02-23 08:44:00,2025-02-23 11:31:00,167,No,0,None,Truck,A5,TRUE,FALSE,Gate1,Gate3,Regular,FALSE,Extended stay,Tina Castro,918-494-1909x422,Toyota,Innova,Blue
+DL89FP9269,2025-03-09 08:01:00,2025-03-09 13:56:00,355,Yes,177.5,UPI,TwoWheeler,G29,TRUE,TRUE,Gate2,Gate2,Visitor,FALSE,Fast exit,Albert Malone,293.964.9811x66217,Tata,Altroz,Red
+KA83HF9495,2025-01-01 15:36:00,2025-01-01 16:16:00,40,No,0,None,Truck,X3,TRUE,FALSE,Gate3,Gate2,Regular,FALSE,Parked incorrectly,Scott Garcia,001-311-481-7246x2297,Maruti Suzuki,Dzire,Green
+MH84FX8115,2025-04-12 20:33:00,2025-04-13 01:27:00,294,No,0,None,TwoWheeler,S21,TRUE,TRUE,Gate1,Gate3,VIP,FALSE,Extended stay,Jessica Buckley,083.353.1959x7353,Toyota,Corolla,White
+KA21LM2900,2025-03-10 12:50:00,2025-03-10 14:08:00,78,No,0,None,Truck,U24,TRUE,FALSE,Gate1,Gate1,Regular,FALSE,Extended stay,Becky Scott,+1-705-593-1511x829,Ford,Figo,Blue
+MH43TG1544,2025-04-07 10:35:00,2025-04-07 17:40:00,425,No,0,None,Car,S15,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,Extended stay,Valerie Ferguson,(567)264-9065,Tata,Altroz,Green
+DL40TJ9045,2025-02-14 12:10:00,2025-02-14 13:18:00,68,No,0,None,Car,V26,TRUE,FALSE,Gate2,Gate1,Visitor,TRUE,Extended stay,Tammy Davis,1769396620,Tata,Harrier,Grey
+KA45RD1986,2025-01-21 17:45:00,2025-01-21 23:45:00,360,No,0,None,Truck,J7,TRUE,TRUE,Gate3,Gate3,Regular,TRUE,Fast exit,Patricia Walker,(688)477-3098x7693,Tata,Harrier,Blue
+TN96JO2758,2025-02-16 13:20:00,2025-02-16 18:31:00,311,No,0,None,Truck,V6,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Extended stay,Kelsey Richards,+1-714-726-0959x1711,Hyundai,Venue,Black
+MH18YD5947,2025-01-16 20:47:00,2025-01-17 03:20:00,393,Yes,196.5,None,Car,N21,TRUE,TRUE,Gate2,Gate1,Visitor,FALSE,Fast exit,Rhonda Lucas,030.232.9250,Mahindra,Scorpio,Green
+MH39UP7823,2025-03-16 14:32:00,2025-03-16 17:54:00,202,No,0,None,TwoWheeler,Z7,FALSE,FALSE,Gate1,Gate1,Regular,FALSE,Extended stay,Richard Jones,812.674.5867,Toyota,Corolla,Blue
+KA50HX6205,2025-04-21 09:25:00,2025-04-21 10:22:00,57,Yes,28.5,UPI,TwoWheeler,K28,FALSE,FALSE,Gate3,Gate2,Regular,FALSE,Parked incorrectly,Alexander Schneider,001-956-331-7102x45095,Tata,Nexon,Red
+MH63XQ1568,2025-02-05 12:59:00,2025-02-05 17:58:00,299,No,0,None,TwoWheeler,F14,TRUE,TRUE,Gate1,Gate3,Regular,FALSE,,John Burns,+1-837-756-1616x4669,Hyundai,Verna,Black
+TN97KT8661,2025-04-08 08:59:00,2025-04-08 12:50:00,231,No,0,None,Truck,X2,TRUE,FALSE,Gate3,Gate2,Visitor,TRUE,Fast exit,Jenny Taylor,929-330-0088x915,Toyota,Fortuner,Green
+TN33SE5415,2025-04-16 11:50:00,2025-04-16 15:20:00,210,No,0,None,Car,F30,TRUE,FALSE,Gate3,Gate2,VIP,FALSE,Parked incorrectly,Jessica Johnson,722.767.9518x3976,Toyota,Fortuner,Silver
+DL89NL5527,2025-01-28 07:05:00,2025-01-28 14:02:00,417,Yes,208.5,CreditCard,Car,C28,TRUE,TRUE,Gate2,Gate2,Visitor,TRUE,Extended stay,Leah Morales,001-478-751-4391,Ford,EcoSport,Black
+KA20RE2518,2025-03-13 07:22:00,2025-03-13 08:16:00,54,Yes,27,None,TwoWheeler,S5,TRUE,FALSE,Gate3,Gate2,Visitor,FALSE,Parked incorrectly,Brian Burton,374.054.4485,Maruti Suzuki,Swift,Grey
+MH43MP1682,2025-02-14 11:30:00,2025-02-14 14:42:00,192,Yes,96,CreditCard,Car,D27,TRUE,FALSE,Gate1,Gate2,Regular,FALSE,Fast exit,Sean Young,200.408.2781x9903,Ford,Endeavour,Silver
+TN84RE3241,2025-04-19 17:09:00,2025-04-19 23:19:00,370,No,0,None,Car,C9,TRUE,TRUE,Gate2,Gate3,Visitor,FALSE,Extended stay,Andrew Newman,866-533-5289,Hyundai,Creta,White
+MH46PN7119,2025-02-04 20:12:00,2025-02-05 00:07:00,235,No,0,None,Car,Z3,TRUE,FALSE,Gate1,Gate1,VIP,TRUE,Extended stay,Christopher Ingram,721-108-4335x747,Ford,Aspire,Blue
+MH42OJ3611,2025-03-23 20:54:00,2025-03-24 04:14:00,440,Yes,220,Cash,Truck,V28,TRUE,TRUE,Gate3,Gate3,Visitor,TRUE,Parked incorrectly,Susan Galloway,385.293.5522x6244,Mahindra,Thar,Green
+MH20XZ5925,2025-04-15 08:40:00,2025-04-15 12:17:00,217,Yes,108.5,UPI,Car,P14,TRUE,FALSE,Gate1,Gate1,VIP,FALSE,Parked incorrectly,Dale Barker,0026792742,Maruti Suzuki,Celerio,Black
+KA36PD6517,2025-03-22 15:09:00,2025-03-22 21:41:00,392,No,0,None,Truck,C5,TRUE,TRUE,Gate2,Gate1,VIP,TRUE,Parked incorrectly,Christine Williams,889.744.7706x87343,Tata,Safari,Blue
+DL26FE1329,2025-03-04 16:28:00,2025-03-04 20:06:00,218,No,0,None,TwoWheeler,A20,TRUE,FALSE,Gate1,Gate3,Regular,TRUE,Parked incorrectly,Lisa Hanna,(083)077-3427,Toyota,Corolla,White
+TN95UV8973,2025-02-25 16:24:00,2025-02-25 21:30:00,306,No,0,None,Truck,Y19,TRUE,TRUE,Gate2,Gate1,VIP,TRUE,Extended stay,Christopher Meyer,574-266-5686x1062,Mahindra,Scorpio,Green
+MH57YS1055,2025-04-18 11:43:00,2025-04-18 12:20:00,37,No,0,None,Car,Y16,TRUE,FALSE,Gate1,Gate3,Visitor,FALSE,Fast exit,Evelyn Hamilton,+1-710-145-1457x46985,Hyundai,Creta,Red
+TN42IN8690,2025-02-04 17:18:00,2025-02-04 17:57:00,39,No,0,None,Car,N11,TRUE,FALSE,Gate2,Gate1,VIP,TRUE,Parked incorrectly,Angela Ponce,+1-712-150-2379x1680,Hyundai,Venue,Grey
+MH40NR5806,2025-01-03 13:35:00,2025-01-03 17:45:00,250,No,0,None,Car,P4,TRUE,TRUE,Gate3,Gate3,Regular,FALSE,Parked incorrectly,Nathaniel Torres,(502)433-5099,Tata,Harrier,Blue
+DL90SB4614,2025-01-22 10:21:00,2025-01-22 16:56:00,395,Yes,197.5,UPI,TwoWheeler,Q10,TRUE,TRUE,Gate3,Gate2,Visitor,TRUE,,Jimmy Hernandez,(726)710-0482x7138,Maruti Suzuki,Celerio,White
+MH81AR6564,2025-04-04 13:16:00,2025-04-04 17:09:00,233,Yes,116.5,None,Truck,N10,TRUE,FALSE,Gate2,Gate3,VIP,FALSE,,Jason Guzman,+1-521-007-8859x4657,Ford,Endeavour,Green
+MH77LN1873,2025-03-28 14:24:00,2025-03-28 20:34:00,370,Yes,185,None,Car,G23,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,Parked incorrectly,Mr. Jonathan Wallace,016-869-6608,Toyota,Corolla,Grey
+TN16WA8797,2025-03-19 20:02:00,2025-03-19 23:45:00,223,Yes,111.5,CreditCard,TwoWheeler,P7,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Fast exit,Kimberly Burton,+1-901-290-9235,Tata,Nexon,Black
+DL36WE9589,2025-01-17 20:38:00,2025-01-18 00:02:00,204,Yes,102,Cash,Truck,A18,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,,Justin Ramirez,(691)896-1154x767,Maruti Suzuki,Dzire,Black
+KA49BY3179,2025-04-16 20:17:00,2025-04-16 22:56:00,159,No,0,None,Truck,H9,TRUE,FALSE,Gate3,Gate2,Visitor,FALSE,Fast exit,Justin Smith,+1-034-724-0283x874,Ford,Aspire,Green
+DL25VL2811,2025-03-02 19:34:00,2025-03-02 22:31:00,177,No,0,None,Car,N29,TRUE,FALSE,Gate1,Gate1,VIP,TRUE,Fast exit,Rachel Zavala,9178223653,Maruti Suzuki,Baleno,Green
+TN33ZH7156,2025-03-17 11:51:00,2025-03-17 19:41:00,470,No,0,None,TwoWheeler,D22,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,Fast exit,Daniel Martinez,(840)473-9292,Mahindra,XUV300,Grey
+MH82SU5482,2025-01-22 10:48:00,2025-01-22 11:06:00,18,No,0,None,Car,K21,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,Fast exit,Derek Rogers,001-355-394-3441x326,Hyundai,i20,Black
+KA58JF4052,2025-01-08 20:00:00,2025-01-08 22:56:00,176,Yes,88,CreditCard,Truck,R11,TRUE,FALSE,Gate2,Gate1,Regular,FALSE,Fast exit,Madison Diaz,+1-803-580-2093x3102,Tata,Nexon,Grey
+TN12RS2198,2025-03-21 11:32:00,2025-03-21 15:05:00,213,No,0,None,Car,E7,TRUE,FALSE,Gate2,Gate2,Regular,TRUE,,Lisa Myers,+1-290-331-2026x040,Maruti Suzuki,Dzire,Red
+MH84UT1641,2025-03-16 13:54:00,2025-03-16 17:27:00,213,Yes,106.5,Cash,Truck,R11,TRUE,FALSE,Gate1,Gate2,Visitor,TRUE,Extended stay,Brooke Gallagher,001-256-136-6248x72873,Mahindra,XUV700,White
+MH54EU6427,2025-03-10 18:30:00,2025-03-11 01:25:00,415,No,0,None,Car,L6,TRUE,TRUE,Gate2,Gate3,Regular,TRUE,,Samantha Banks,001-133-441-2856x36819,Maruti Suzuki,Swift,Red
+MH16AU9588,2025-02-09 06:57:00,2025-02-09 11:43:00,286,Yes,143,UPI,TwoWheeler,L16,TRUE,TRUE,Gate2,Gate1,VIP,FALSE,Fast exit,Donna Rogers,+1-769-755-7054x858,Ford,Aspire,Red
+DL91AS6809,2025-01-04 17:18:00,2025-01-04 20:49:00,211,No,0,None,Truck,V14,TRUE,FALSE,Gate3,Gate3,Visitor,TRUE,Extended stay,Sean Young,+1-539-502-1585x1078,Ford,Aspire,Green
+DL43YP4520,2025-01-08 13:21:00,2025-01-08 19:49:00,388,Yes,194,Cash,Truck,M29,TRUE,TRUE,Gate1,Gate1,Visitor,FALSE,,Melissa Taylor,021.480.6489,Honda,City,Grey
+TN64IL2225,2025-04-23 17:18:00,2025-04-23 17:33:00,15,Yes,7.5,UPI,TwoWheeler,N8,TRUE,FALSE,Gate2,Gate1,VIP,TRUE,Fast exit,Lauren Hobbs,972-507-3348x541,Hyundai,Verna,Blue
+TN50IJ1529,2025-04-25 09:42:00,2025-04-25 15:40:00,358,No,0,None,TwoWheeler,U1,TRUE,TRUE,Gate2,Gate2,Regular,FALSE,Fast exit,Susan Harris,0487404510,Ford,Aspire,Blue
+TN58AM8056,2025-02-15 19:44:00,2025-02-16 00:27:00,283,Yes,141.5,CreditCard,Truck,L12,TRUE,TRUE,Gate1,Gate3,VIP,FALSE,,Dustin Barnes,001-909-090-6156,Honda,Civic,White
+KA66NT4788,2025-02-01 09:05:00,2025-02-01 12:35:00,210,No,0,None,Car,Q27,FALSE,FALSE,Gate1,Gate3,Visitor,FALSE,Parked incorrectly,James Collins,+1-596-102-8271,Honda,City,Black
+DL58XX6277,2025-03-20 08:53:00,2025-03-20 10:38:00,105,Yes,52.5,UPI,Car,E25,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Fast exit,Timothy Watson,2717497564,Maruti Suzuki,Swift,Grey
+TN52HY9956,2025-03-13 19:34:00,2025-03-13 20:04:00,30,Yes,15,None,TwoWheeler,N22,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Fast exit,Tyler Young,557-600-6368x0974,Toyota,Fortuner,White
+MH49YD6813,2025-02-11 13:10:00,2025-02-11 18:59:00,349,Yes,174.5,UPI,Truck,Z25,FALSE,TRUE,Gate3,Gate3,Regular,FALSE,Fast exit,Rachel Harris,227.668.6081x120,Maruti Suzuki,Dzire,White
+DL17ED8994,2025-02-08 06:30:00,2025-02-08 07:48:00,78,Yes,39,Cash,Car,M20,TRUE,FALSE,Gate2,Gate2,VIP,TRUE,,Ralph Bush DDS,(272)121-7029x69781,Maruti Suzuki,Celerio,Red
+MH68RH5145,2025-03-01 15:55:00,2025-03-01 20:39:00,284,Yes,142,None,TwoWheeler,T25,TRUE,TRUE,Gate2,Gate2,VIP,TRUE,Fast exit,Elizabeth Myers,+1-169-771-8437x17238,Hyundai,Creta,White
+TN50RO1133,2025-02-14 20:43:00,2025-02-15 00:57:00,254,Yes,127,Cash,Car,E6,TRUE,TRUE,Gate1,Gate3,Visitor,TRUE,Fast exit,Tiffany Horne,174-521-8581x6083,Honda,Accord,Blue
+MH55CY2298,2025-03-27 20:17:00,2025-03-27 22:17:00,120,Yes,60,Cash,TwoWheeler,N14,TRUE,FALSE,Gate1,Gate1,VIP,TRUE,,Rhonda Evans,+1-379-795-6227x7817,Tata,Altroz,Green
+TN75NT9446,2025-01-03 19:32:00,2025-01-04 01:56:00,384,No,0,None,Car,G22,TRUE,TRUE,Gate1,Gate3,VIP,TRUE,,Steven Sanchez,406.401.0524x7271,Honda,Accord,Green
+MH87IJ3830,2025-04-14 15:42:00,2025-04-14 22:09:00,387,No,0,None,Car,Y25,TRUE,TRUE,Gate1,Gate2,VIP,TRUE,,Brittany Harris,016.961.6670x8781,Ford,Aspire,White
+KA39NN3814,2025-04-24 16:08:00,2025-04-24 18:56:00,168,Yes,84,CreditCard,TwoWheeler,H8,TRUE,FALSE,Gate2,Gate2,Visitor,FALSE,Extended stay,Tracy Alvarado,140-292-4605,Toyota,Camry,Red
+KA60WF3083,2025-04-01 14:10:00,2025-04-01 14:45:00,35,Yes,17.5,CreditCard,Car,K1,TRUE,FALSE,Gate3,Gate3,VIP,FALSE,Fast exit,Cynthia Taylor,001-275-847-3548x3927,Ford,Aspire,Red
+TN33GM6204,2025-01-15 12:42:00,2025-01-15 13:41:00,59,Yes,29.5,UPI,Truck,S12,TRUE,FALSE,Gate2,Gate2,Regular,FALSE,,Melissa Burnett,001-211-530-2952x901,Maruti Suzuki,Celerio,White
+KA53FJ8064,2025-02-06 15:40:00,2025-02-06 16:13:00,33,Yes,16.5,UPI,Truck,F13,TRUE,FALSE,Gate3,Gate1,Regular,FALSE,Extended stay,Nicholas Anderson,001-805-530-9713x83902,Hyundai,Verna,Green
+MH19FQ4448,2025-03-24 07:33:00,2025-03-24 12:32:00,299,Yes,149.5,Cash,Car,L30,TRUE,TRUE,Gate2,Gate2,VIP,TRUE,Fast exit,Andrew Hansen,226-289-8331,Hyundai,Verna,Grey
+TN50NS1254,2025-01-01 15:47:00,2025-01-01 19:41:00,234,Yes,117,CreditCard,Car,C4,TRUE,FALSE,Gate2,Gate2,Regular,FALSE,Parked incorrectly,Taylor Henderson,001-695-570-6428x985,Honda,City,Green
+MH82IB5255,2025-01-01 11:23:00,2025-01-01 13:32:00,129,No,0,None,TwoWheeler,O11,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Christopher Weaver,388.493.7896x6678,Mahindra,Scorpio,Grey
+MH61UG6543,2025-03-15 16:06:00,2025-03-15 18:41:00,155,No,0,None,Truck,Y1,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Christopher Montgomery,119.651.4106,Honda,Civic,White
+DL10XH8627,2025-03-06 09:04:00,2025-03-06 15:54:00,410,No,0,None,TwoWheeler,U2,TRUE,TRUE,Gate3,Gate3,VIP,FALSE,,Daniel Davis,731-454-3939,Ford,Endeavour,Grey
+MH24WF4420,2025-04-09 13:03:00,2025-04-09 19:22:00,379,No,0,None,Car,W6,TRUE,TRUE,Gate2,Gate1,Visitor,FALSE,Parked incorrectly,Dr. Robert Howard,8913286332,Tata,Harrier,Silver
+KA17NY2607,2025-01-10 19:28:00,2025-01-11 00:57:00,329,Yes,164.5,Cash,TwoWheeler,H18,FALSE,TRUE,Gate2,Gate2,VIP,FALSE,Fast exit,Anthony Mcdonald,(083)094-2325x88272,Honda,CR-V,Red
+MH11FF9188,2025-04-04 19:30:00,2025-04-05 01:52:00,382,No,0,None,Car,L21,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Extended stay,Howard Nunez,+1-052-625-3796,Hyundai,Venue,Blue
+KA43AQ7690,2025-04-05 08:45:00,2025-04-05 10:12:00,87,Yes,43.5,Cash,Truck,U12,FALSE,FALSE,Gate3,Gate3,Regular,TRUE,Parked incorrectly,Sarah Patterson,+1-831-034-4100x47795,Honda,CR-V,Grey
+KA44JV4327,2025-02-26 11:49:00,2025-02-26 15:53:00,244,No,0,None,Car,A11,TRUE,TRUE,Gate3,Gate2,Visitor,TRUE,Extended stay,Austin Johnson,1259784221,Maruti Suzuki,Celerio,Green
+MH95ZS7766,2025-02-28 08:30:00,2025-02-28 11:26:00,176,No,0,None,Truck,W14,TRUE,FALSE,Gate2,Gate2,VIP,FALSE,Parked incorrectly,April Dennis,001-538-742-5252x1348,Ford,Figo,Green
+DL95TN1528,2025-04-07 20:38:00,2025-04-07 23:17:00,159,Yes,79.5,None,TwoWheeler,Q16,TRUE,FALSE,Gate3,Gate3,VIP,FALSE,Parked incorrectly,Deanna Castillo,001-390-530-7970x365,Tata,Nexon,Grey
+MH72LQ2566,2025-04-17 12:55:00,2025-04-17 16:59:00,244,No,0,None,Car,Y21,TRUE,TRUE,Gate2,Gate2,VIP,TRUE,,Samantha Benitez,+1-034-942-8221x894,Honda,Civic,Green
+DL84LB1203,2025-04-03 06:39:00,2025-04-03 10:37:00,238,Yes,119,UPI,TwoWheeler,S14,TRUE,FALSE,Gate3,Gate1,Regular,FALSE,Parked incorrectly,Pam Patel,001-731-897-6710,Honda,Accord,Grey
+TN62RW8857,2025-04-12 09:21:00,2025-04-12 13:11:00,230,Yes,115,CreditCard,TwoWheeler,J27,TRUE,FALSE,Gate3,Gate2,VIP,FALSE,Extended stay,Thomas Warren,720-957-7250,Mahindra,XUV300,Red
+DL64LF8953,2025-03-17 07:03:00,2025-03-17 13:45:00,402,Yes,201,Cash,Car,Z11,TRUE,TRUE,Gate2,Gate2,VIP,FALSE,,Mark Garcia,781-804-9294x7520,Toyota,Fortuner,Green
+DL45YN5105,2025-02-13 14:49:00,2025-02-13 18:34:00,225,No,0,None,TwoWheeler,H6,TRUE,FALSE,Gate3,Gate1,Visitor,TRUE,Fast exit,Kaitlyn Harrell,489-128-1816,Ford,Aspire,White
+MH89BB4859,2025-03-10 20:12:00,2025-03-11 03:53:00,461,Yes,230.5,None,Car,K2,TRUE,TRUE,Gate3,Gate1,VIP,FALSE,Fast exit,Jeffrey Rivers,+1-148-317-9943x9172,Toyota,Corolla,Black
+MH95QV8097,2025-03-05 10:04:00,2025-03-05 10:42:00,38,Yes,19,Cash,Car,R2,TRUE,FALSE,Gate3,Gate3,Visitor,FALSE,Extended stay,Kendra Mack,112.775.7483,Hyundai,i20,Grey
+DL14VL8219,2025-04-13 09:26:00,2025-04-13 15:13:00,347,No,0,None,TwoWheeler,P25,TRUE,TRUE,Gate3,Gate3,VIP,FALSE,Extended stay,William Dickerson,+1-910-966-0514x137,Maruti Suzuki,Swift,Red
+TN36AZ7878,2025-04-27 19:00:00,2025-04-27 20:05:00,65,No,0,None,Car,D23,TRUE,FALSE,Gate3,Gate1,VIP,TRUE,Parked incorrectly,Jennifer Wilson,3708344063,Honda,City,Red
+MH37FW5951,2025-03-25 11:36:00,2025-03-25 16:22:00,286,Yes,143,UPI,Car,X6,TRUE,TRUE,Gate1,Gate1,Regular,FALSE,,Jamie Dillon,+1-632-126-4713x3201,Tata,Nexon,Blue
+KA89PH9917,2025-02-27 09:59:00,2025-02-27 10:48:00,49,Yes,24.5,None,Truck,B2,TRUE,FALSE,Gate2,Gate3,Regular,FALSE,Parked incorrectly,Brandon Martinez,379.773.8741x887,Mahindra,Scorpio,Black
+DL99VP2961,2025-03-10 07:30:00,2025-03-10 12:26:00,296,No,0,None,Car,S17,TRUE,TRUE,Gate1,Gate3,Visitor,FALSE,,Kyle Herrera,387-721-3718,Mahindra,XUV300,Blue
+DL91JN8488,2025-02-08 15:10:00,2025-02-08 15:45:00,35,Yes,17.5,CreditCard,Car,X13,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Parked incorrectly,Katelyn Riggs,+1-750-777-7972,Tata,Harrier,Silver
+KA95NV1976,2025-01-06 16:30:00,2025-01-06 21:26:00,296,Yes,148,UPI,Car,N14,TRUE,TRUE,Gate3,Gate2,VIP,FALSE,,Katie Hoffman,001-940-951-3328x887,Hyundai,i20,Silver
+DL66NE7587,2025-03-03 13:46:00,2025-03-03 15:55:00,129,Yes,64.5,Cash,Truck,K23,TRUE,FALSE,Gate3,Gate3,Visitor,FALSE,Extended stay,Daniel Gonzalez,417.933.6323x49948,Honda,CR-V,Black
+DL81WR7759,2025-04-01 13:22:00,2025-04-01 16:49:00,207,No,0,None,TwoWheeler,L25,TRUE,FALSE,Gate1,Gate3,Regular,FALSE,Fast exit,Christopher Jackson,3118444310,Honda,Accord,Green
+DL23RV7760,2025-03-03 17:58:00,2025-03-03 18:15:00,17,No,0,None,TwoWheeler,L7,TRUE,FALSE,Gate2,Gate1,Visitor,TRUE,Extended stay,Brian Gomez,408.742.4331,Mahindra,Thar,Blue
+KA58KD9902,2025-01-04 09:58:00,2025-01-04 15:25:00,327,Yes,163.5,Cash,Car,D13,TRUE,TRUE,Gate1,Gate3,Regular,TRUE,Parked incorrectly,Brittney Dominguez,3114503405,Toyota,Innova,Silver
+MH43FL4816,2025-04-13 20:43:00,2025-04-14 04:20:00,457,Yes,228.5,UPI,Car,C26,FALSE,TRUE,Gate1,Gate1,Regular,FALSE,Parked incorrectly,Sydney Wilson,001-689-315-4053x5495,Honda,CR-V,Green
+TN31WB5957,2025-01-09 14:25:00,2025-01-09 17:47:00,202,Yes,101,Cash,Truck,B17,TRUE,FALSE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Aaron White,211-977-7696,Honda,Accord,Red
+DL67XH7898,2025-02-21 17:05:00,2025-02-22 00:35:00,450,Yes,225,UPI,Truck,U12,TRUE,TRUE,Gate3,Gate1,Visitor,TRUE,Parked incorrectly,Christina Guerrero,+1-463-769-0442,Tata,Harrier,Green
+KA35TB1937,2025-01-23 08:22:00,2025-01-23 11:09:00,167,No,0,None,Car,I1,TRUE,FALSE,Gate1,Gate2,Regular,TRUE,Fast exit,Charles Lopez,001-940-793-1422x793,Toyota,Camry,Silver
+KA66LZ4029,2025-03-09 15:57:00,2025-03-09 20:28:00,271,Yes,135.5,Cash,Car,Q29,TRUE,TRUE,Gate1,Gate2,VIP,TRUE,,Kelly Price,400-201-2421x174,Tata,Altroz,Blue
+MH55YL6018,2025-04-10 11:09:00,2025-04-10 17:42:00,393,Yes,196.5,Cash,TwoWheeler,H13,TRUE,TRUE,Gate1,Gate3,VIP,FALSE,Fast exit,Wanda Johnson,001-765-614-1358x94171,Ford,Endeavour,Blue
+KA88NA4931,2025-03-09 09:49:00,2025-03-09 11:18:00,89,Yes,44.5,Cash,TwoWheeler,E23,TRUE,FALSE,Gate3,Gate2,VIP,TRUE,Fast exit,Savannah Rios,001-496-165-1162x1250,Tata,Nexon,White
+TN39ZE5488,2025-01-21 07:26:00,2025-01-21 13:41:00,375,No,0,None,Truck,L25,TRUE,TRUE,Gate1,Gate1,VIP,FALSE,Parked incorrectly,Gregory Wright,(343)596-6327x876,Tata,Harrier,Grey
+TN71RN5115,2025-01-19 08:15:00,2025-01-19 11:58:00,223,Yes,111.5,Cash,Truck,I5,TRUE,FALSE,Gate2,Gate3,Visitor,FALSE,Extended stay,Melissa Garcia,945-838-1038,Ford,Figo,White
+DL22HB2578,2025-03-28 20:02:00,2025-03-28 23:54:00,232,No,0,None,TwoWheeler,T16,TRUE,FALSE,Gate3,Gate2,Visitor,TRUE,Parked incorrectly,Dave Jordan,763-069-9756,Toyota,Camry,Red
+DL49YG2428,2025-01-27 20:34:00,2025-01-28 04:13:00,459,Yes,229.5,UPI,Truck,U26,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Parked incorrectly,Benjamin Hoover,321-722-3165,Hyundai,i20,White
+DL96KD1122,2025-01-15 11:06:00,2025-01-15 13:59:00,173,No,0,None,Truck,C18,TRUE,FALSE,Gate3,Gate3,VIP,FALSE,,Ms. Kristen Johnson,517.030.4525,Hyundai,Creta,Green
+KA78YU8999,2025-01-13 11:29:00,2025-01-13 18:09:00,400,Yes,200,CreditCard,Truck,J2,TRUE,TRUE,Gate2,Gate2,Regular,TRUE,Fast exit,Jennifer Arroyo,444.671.4652x2329,Honda,Civic,Green
+KA85QY8860,2025-04-24 14:42:00,2025-04-24 19:39:00,297,No,0,None,Car,Y11,TRUE,TRUE,Gate2,Gate1,Regular,TRUE,Fast exit,Craig Williams MD,(441)807-2465,Toyota,Corolla,White
+MH95NZ8709,2025-01-14 17:04:00,2025-01-14 20:03:00,179,Yes,89.5,None,TwoWheeler,H3,TRUE,FALSE,Gate1,Gate3,VIP,TRUE,Fast exit,James Mcgee,6027801358,Maruti Suzuki,Swift,White
+KA59LI6832,2025-02-02 14:18:00,2025-02-02 14:49:00,31,Yes,15.5,UPI,Truck,G11,TRUE,FALSE,Gate1,Gate1,Visitor,FALSE,,Joseph Roach,9797073844,Mahindra,Thar,Grey
+TN51IX7932,2025-01-12 14:51:00,2025-01-12 21:53:00,422,Yes,211,None,Car,U29,TRUE,TRUE,Gate1,Gate3,Visitor,TRUE,Extended stay,Lisa Tran,(526)035-9234,Tata,Safari,Black
+DL76ZN9982,2025-03-03 20:06:00,2025-03-04 01:59:00,353,No,0,None,TwoWheeler,Q29,TRUE,TRUE,Gate1,Gate2,Visitor,FALSE,Parked incorrectly,David Smith,001-383-590-2271,Toyota,Innova,Grey
+TN83SH1214,2025-01-06 09:35:00,2025-01-06 12:16:00,161,Yes,80.5,CreditCard,TwoWheeler,I3,TRUE,FALSE,Gate2,Gate1,Visitor,TRUE,Fast exit,Megan Rogers,001-659-181-8909x5302,Maruti Suzuki,Celerio,Black
+MH27AM9799,2025-04-23 14:17:00,2025-04-23 21:00:00,403,No,0,None,Car,C9,TRUE,TRUE,Gate3,Gate1,Visitor,TRUE,,Thomas Robertson,676-885-7809x73881,Hyundai,Venue,Blue
+MH72RN7840,2025-02-27 13:56:00,2025-02-27 19:20:00,324,Yes,162,Cash,Truck,W5,TRUE,TRUE,Gate3,Gate2,Visitor,FALSE,Fast exit,Carly Lopez,+1-748-856-1190,Hyundai,Creta,Red

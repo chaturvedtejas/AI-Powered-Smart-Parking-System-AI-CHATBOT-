@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Parking Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="pns_logo.png">
+  </head>
+
+  <body data-theme="present">
+    <!-- Toggle Button -->
+    <div class="toggle-button" id="toggle-button">
+      <svg class="h-6 w-6 text-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+        <path fill-rule="evenodd" d="M2 10a8 8 0 1116 0 8 8 0 01-16 0zm6.39-2.908a.75.75 0 01.766.027l3.5 2.25a.75.75 0 010 1.262l-3.5 2.25A.75.75 0 018 12.25v-4.5a.75.75 0 01.39-.658z" clip-rule="evenodd" />
+      </svg>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar glass" id="sidebar">
+      <div class="resize-handle" id="resize-handle"></div>
+      <!-- Header -->
+      <header class="px-4 py-3 flex items-center justify-between border-b pop-in" style="border-color: var(--border-color);">
+        <img src="pns_logo.png" alt="Parking Assistant Logo" class="h-8 w-8 rounded-lg object-contain transition-transform duration-300 hover:scale-110" />
+        <div class="flex items-center space-x-3">
+          <div class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+            <svg class="h-5 w-5" style="color: var(--text-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" id="theme-icon">
+              {/* Icon will be set by JS */}
+            </svg>
+          </div>
+          <div class="close-button" id="close-button" title="Close Sidebar">
+            <svg class="h-5 w-5" style="color: var(--text-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M15.707 15.707a1 1 0 01-1.414 0L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 011.414-1.414L10 8.586l4.293-4.293a1 1 0 011.414 1.414L11.414 10l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd" />
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- Chat Display Area -->
+      <div id="chatbox" class="flex-1 overflow-y-auto p-4 space-y-4">
+        <div class="flex items-center space-x-2 mb-6 pop-in" style="animation-delay: 0.2s;">
+          <div class="w-1.5 h-1.5 bg-blue-400 rounded-full animate-pulse"></div>
+          <p class="text-xs" style="color: var(--subtext-color);">Ask about parking, vehicle details, or click 📍 for nearby spots.</p>
+        </div>
+
+        <!-- Welcome message -->
+        <div class="flex items-start space-x-2 pop-in" style="animation-delay: 0.4s;">
+          <div class="h-7 w-7 rounded-full accent-gradient flex items-center justify-center flex-shrink-0">
+            <svg class="h-4 w-4 text-white" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M2 10a8 8 0 1116 0 8 8 0 01-16 0zm6.39-2.908a.75.75 0 01.766.027l3.5 2.25a.75.75 0 010 1.262l-3.5 2.25A.75.75 0 018 12.25v-4.5a.75.75 0 01.39-.658z" />
+            </svg>
+          </div>
+          <div class="chat-bubble chat-bubble-bot">
+            <p class="text-sm bot-message-content" style="color: var(--text-color);">Hello there! 😊 I'm your AI parking assistant. You can:<br>
+              <ul class="mt-2 space-y-1 text-xs">
+                <li>- Find parking near a place (e.g., 'parking near Eiffel Tower')</li>
+                <li>- Look up vehicle details (e.g., 'TS07AB1234')</li>
+                <li>- Click 📍 for parking near your current location.</li>
+                <li>- Upload a number plate image (mocked). 📷</li>
+              </ul>
+            </p>
+            <div class="timestamp" id="welcome-timestamp"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Input -->
+      <div class="p-3 border-t pop-in" style="border-color: var(--border-color); animation-delay: 0.6s;">
+        <div class="flex gap-2 items-center footer-buttons-container">
+          <div class="footer-input-container">
+            <input
+              type="text"
+              id="userInput"
+              placeholder="Ask anything or enter number plate..."
+              class="px-3 py-2.5 rounded-lg text-sm input-focus"
+              style="color: var(--text-color);"
+              onkeypress="if(event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); sendMessage(); }"
+            />
+          </div>
+          <button
+            id="locationBtn"
+            class="p-2.5 rounded-lg accent-gradient flex items-center justify-center send-button location-button"
+            title="Find parking near my location"
+            type="button"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 2a6 6 0 00-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 00-6-6zm0 8a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+            </svg>
+          </button>
+          <input type="file" id="imageUpload" accept="image/*" style="display:none;" />
+          <button
+            id="imageUploadBtn"
+            class="p-2.5 rounded-lg accent-gradient flex items-center justify-center send-button image-upload-button"
+            title="Upload number plate image (mocked)"
+            type="button"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 2H4v6.5l4-4 3 3 3-6 2 3V5zm0 6.5v4H4v-4l4-4 3 3 2-4 3 5zM3 5a1 1 0 011-1h12a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V5z" clip-rule="evenodd" />
+            </svg>
+          </button>
+          <button
+            id="sendBtn"
+            onclick="sendMessage()"
+            class="p-2.5 rounded-lg accent-gradient flex items-center justify-center send-button"
+            title="Send Message"
+            type="button"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </button>
+        </div>
+        <div class="text-xs text-center mt-2" style="color: var(--subtext-color);">
+          Smart Parking AI ✨
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
