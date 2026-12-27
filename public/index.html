@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Smart Parking Assistant</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="tailwind.css">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/png" href="pns_logo.png">
   </head>
@@ -26,8 +26,7 @@
         <div class="flex items-center space-x-3">
           <div class="theme-toggle" id="theme-toggle" title="Toggle Theme">
             <svg class="h-5 w-5" style="color: var(--text-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" id="theme-icon">
-              {/* Icon will be set by JS */}
-            </svg>
+              </svg>
           </div>
           <div class="close-button" id="close-button" title="Close Sidebar">
             <svg class="h-5 w-5" style="color: var(--text-color);" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
@@ -55,9 +54,9 @@
             <p class="text-sm bot-message-content" style="color: var(--text-color);">Hello there! 😊 I'm your AI parking assistant. You can:<br>
               <ul class="mt-2 space-y-1 text-xs">
                 <li>- Find parking near a place (e.g., 'parking near Eiffel Tower')</li>
-                <li>- Look up vehicle details (e.g., 'TS07AB1234')</li>
+                <li>- Look up vehicle details (e.g., 'TN17LO5986')</li>
                 <li>- Click 📍 for parking near your current location.</li>
-                <li>- Upload a number plate image (mocked). 📷</li>
+                <li>- Upload a number plate image. 📷</li>
               </ul>
             </p>
             <div class="timestamp" id="welcome-timestamp"></div>
@@ -92,7 +91,7 @@
           <button
             id="imageUploadBtn"
             class="p-2.5 rounded-lg accent-gradient flex items-center justify-center send-button image-upload-button"
-            title="Upload number plate image (mocked)"
+            title="Upload number plate image"
             type="button"
           >
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 20 20" fill="currentColor">

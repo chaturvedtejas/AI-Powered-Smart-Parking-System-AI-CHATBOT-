@@ -14,6 +14,13 @@ const sendBtn = document.getElementById('sendBtn');
 
 const actionButtons = [sendBtn, locationBtn, imageUploadBtn];
 
+// All text from the user, the server or Google is escaped before it reaches the page.
+function escapeHtml(value) {
+  const el = document.createElement('div');
+  el.textContent = String(value ?? '');
+  return el.innerHTML.replace(/"/g, '&quot;');
+}
+
 // Sidebar Toggle
 function toggleSidebar() {
   const isOpen = sidebar.classList.contains('open');
@@ -110,28 +117,18 @@ function getTimestamp() {
   return new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true });
 }
 
-function typeMessageContent(element, messageContent, speed = 20, onComplete = null) {
-  let i = 0;
-  const typingSpeed = messageContent.length > 100 ? speed / 2 : speed;
-
+function typeMessageContent(element, text, speed = 15, onComplete = null) {
+  element.style.whiteSpace = 'pre-line';
+  const step = text.length > 100 ? 3 : 1;
+  let shown = 0;
   function type() {
-    if (i < messageContent.length) {
-      element.innerHTML += messageContent.charAt(i);
-      i++;
-      chatbox.scrollTop = chatbox.scrollHeight;
-      setTimeout(type, typingSpeed);
-    } else {
-      element.innerHTML = messageContent;
-      const cursor = element.querySelector('.typing-cursor');
-      if(cursor) cursor.remove();
-      if (onComplete) onComplete();
-    }
+    shown += step;
+    element.textContent = text.slice(0, shown);
+    chatbox.scrollTop = chatbox.scrollHeight;
+    if (shown < text.length) setTimeout(type, speed);
+    else if (onComplete) onComplete();
   }
-  element.innerHTML = '';
   type();
-  if (!messageContent.includes('<') && !messageContent.includes('>')) {
-    element.innerHTML += '<span class="typing-cursor"></span>';
-  }
 }
 
 function setButtonsDisabled(disabled) {
@@ -172,24 +169,24 @@ function displayBotMessage(responseData) {
   let messageContentHtml;
 
   if (typeof responseData === 'string') {
-    messageContentHtml = responseData.replace(/\n/g, '<br/>');
+    messageContentHtml = responseData;
   } else if (responseData && typeof responseData === 'object') {
     if (responseData.type === 'parking_list' && responseData.places) {
-      messageContentHtml = `<div class="response-card"><p class="text-sm font-semibold mb-2">${responseData.title}</p><div class="parking-cards-container">`;
+      messageContentHtml = `<div class="response-card"><p class="text-sm font-semibold mb-2">${escapeHtml(responseData.title)}</p><div class="parking-cards-container">`;
       responseData.places.forEach(p => {
         messageContentHtml += `
           <div class="parking-card">
-            <p class="text-sm font-semibold mb-1">${p.name}</p>
-            <p class="text-xs text-[var(--subtext-color)] mb-2">${p.address}</p>
-            <p class="text-xs mb-2"><span>⭐ ${p.rating}</span> | <span class="${p.status === 'Open' ? 'text-green-400' : (p.status === 'Closed' ? 'text-red-400' : '')}">🕒 ${p.status}</span></p>
-            <a href="${p.google_maps_url}" target="_blank" class="map-link text-xs">View on Map ↗</a>
+            <p class="text-sm font-semibold mb-1">${escapeHtml(p.name)}</p>
+            <p class="text-xs text-[var(--subtext-color)] mb-2">${escapeHtml(p.address)}</p>
+            <p class="text-xs mb-2"><span>📏 ${escapeHtml(p.distance_str)}</span> | <span>⭐ ${escapeHtml(p.rating)}</span> | <span class="${p.status === 'Open' ? 'text-green-400' : (p.status === 'Closed' ? 'text-red-400' : '')}">🕒 ${escapeHtml(p.status)}</span></p>
+            <a href="${escapeHtml(p.google_maps_url)}" target="_blank" rel="noopener" class="map-link text-xs">View on Map ↗</a>
           </div>`;
       });
       messageContentHtml += '</div></div>';
     } else if (responseData.type === 'vehicle_details' && responseData.details) {
-      messageContentHtml = `<div class="response-card"><p class="text-sm font-semibold mb-2">${responseData.title}</p><ul class="space-y-1.5">`;
+      messageContentHtml = `<div class="response-card"><p class="text-sm font-semibold mb-2">${escapeHtml(responseData.title)}</p><ul class="space-y-1.5">`;
       responseData.details.forEach(d => {
-        messageContentHtml += `<li class="text-xs"><strong>${d.label}:</strong> ${d.value}</li>`;
+        messageContentHtml += `<li class="text-xs"><strong>${escapeHtml(d.label)}:</strong> ${escapeHtml(d.value)}</li>`;
       });
       messageContentHtml += '</ul></div>';
     } else {
@@ -251,7 +248,7 @@ function displayError(errorMessageText) {
     </div>
   `);
   const errorElement = document.getElementById(errorId);
-  typeMessageContent(errorElement, errorMessageText.replace(/\n/g, '<br/>'), 15, () => {
+  typeMessageContent(errorElement, errorMessageText, 15, () => {
     setButtonsDisabled(false);
     userInput.focus();
   });
@@ -283,7 +280,7 @@ async function makeApiCall(endpoint, formData) {
     }
   } catch (error) {
     console.error("API Call Error:", error);
-    displayError(`Network or server error: ${error.message}. Please check your connection and try again.`);
+    displayError(error.message === 'Failed to fetch' ? 'Could not reach the server. Please check your connection.' : error.message);
   }
 }
 
@@ -298,7 +295,7 @@ async function sendMessage() {
   chatbox.insertAdjacentHTML('beforeend', `
     <div class="flex items-start justify-end space-x-2 pop-in">
       <div class="chat-bubble chat-bubble-user">
-        <p class="text-sm" style="color: var(--text-color);">${message.replace(/\n/g, '<br/>')}</p>
+        <p class="text-sm" style="color: var(--text-color);">${escapeHtml(message)}</p>
         <div class="timestamp">${getTimestamp()}</div>
       </div>
       <div class="h-7 w-7 rounded-full flex items-center justify-center flex-shrink-0" style="background-color: var(--chat-bg);">
